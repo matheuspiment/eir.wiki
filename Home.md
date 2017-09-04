@@ -1,1 +1,21 @@
-## Bem vindo à Wiki do Projeto eir (Deusa da Cura)!
+## Bem vindo à Wiki do Projeto Eir (Deusa da Cura)!
+
+O Eir é um projeto de um website para os cidadão da cidade de Goiânia-Goiás. O projeto tem como finalidade  facilitar o acesso à informação de disponibilidade de medicamentos em Unidades Básicas de Saúde, Hospitais e Farmácias de Alto Custo da Prefeitura Municipal de Goiânia ­ GO.
+
+Este sistema é desenvolvido por graduandos da Universidade Federal de Goiás, do curso de Bacharelado em Engenharia de Software. 
+
+## Equipe
+
+| Nome | E-mail | Git |
+|------|--------|-----|
+|Alexandre José Messias de Lara | thealexandrelara@gmail.com | @thealexandrelara |
+| Antonio Arlis Santos da Silva | antonio.silva27@outlook.com | @antlisufg |
+| Beatriz Nogueira Carvalho da Silveira | beatrizncsilveira@gmail.com | @BeatrizN |
+| Keslley Lima da Silva | keslleyls@outlook.com | @keslleylima |
+| Matheus Ribeiro Pimenta Nunes | matheuspiment@hotmail.com | @matheuspiment |
+
+## Patrocinador
+
+| Nome | E-mail | Github |
+|------|--------|--------|
+| Otávio Calaça Xavier | otavio@inf.ufg.br | @otaviocx |

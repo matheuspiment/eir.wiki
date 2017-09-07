@@ -11,7 +11,7 @@
 * [PGP-Plano Geral de Projeto](https://github.com/matheuspiment/eir/wiki/PGP_Plano-Geral-de-Projeto)
 * [PGRQ-Plano de Gerenciamento dos Requisitos](https://github.com/matheuspiment/eir/wiki/PGRQ_Plano-de-Gerenciamento-dos-Requisitos)
 * [PGC-Plano de Gerenciamento do Cronograma](https://github.com/matheuspiment/eir/wiki/PGC_Plano-de-Gerenciamento-do-Cronograma)
-* [PGCOM-Plano de Gerenciamento das Comunicações](https://github.com/matheuspiment/eir/wiki/PGCOM_Plano-de-Gerenciamento-das-Comunicações)
+* [PGCO-Plano de Gerenciamento das Comunicações](https://github.com/matheuspiment/eir/wiki/PGCO_Plano-de-Gerenciamento-das-Comunicações)
 * [PGCT-Plano de Gerenciamento dos Custos](https://github.com/matheuspiment/eir/wiki/PGCT_Plano-de-Gerenciamento-dos-Custos)
 * [PGE-Plano de Gerenciamento do Escopo](https://github.com/matheuspiment/eir/wiki/PGE_Plano-de-Gerenciamento-do-Escopo)
 * [PGQ-Plano de Gerenciamento da Qualidade](https://github.com/matheuspiment/eir/wiki/PGQ_Plano-de-Gerenciamento-da-Qualidade)

@@ -34,7 +34,7 @@ Nome do Documento: é o nome do artefato completo sem abreviação.
   </p>
   
 <p>  
-Observação: Todas as letras que formam o acrônimo do artefato de ser em maiúsculo.
+Observação: Todas as letras que formam o acrônimo do artefato devem ser em maiúsculo.
   </p>
   
 #### 2.2 Versão do documento

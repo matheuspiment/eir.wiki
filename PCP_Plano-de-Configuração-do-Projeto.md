@@ -20,7 +20,7 @@ O Plano de Gerenciamento de Configuração deve ser mantido atualizado para refl
 #### 2.1 Identificação do documento
 Todos os itens de configuração (exceto o código fonte) devem se identificado conforme abaixo:
 <p>
-   ACRÔNIMO - Nome do Documento
+   ACRÔNIMO_Nome do Documento
    </p>
 
 <p>

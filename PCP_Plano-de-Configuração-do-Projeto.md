@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 ## 1. Introdução
 
@@ -68,7 +68,7 @@ O número de versão dos artefatos muda de acordo com as regras descritas a segu
 | PGC | Plano de Gerenciamento do Cronograma |
 | PGR | Plano de Gerenciamento dos Riscos |
 | PGA | Plano de Gerenciamento das Aquisições |
-| PGCOM | Plano de Gerenciamento das Comunicações |
+| PGCO | Plano de Gerenciamento das Comunicações |
 | PGCT | Plano de Gerenciamento dos Custos |
 | PGQ | Plano de Gerenciamento da Qualidade |
 | PGPI | Plano de Gerenciamento das Partes Interessadas |

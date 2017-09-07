@@ -1,6 +1,6 @@
 Versão: 1.00
 
-# 1. Introdução
+## 1. Introdução
 
 #### 1.1 Objetivos 
 Este documento tem como objetivo criar um padrão a ser seguido por todos os membros da equipe para garantir maior controle do produto no decorrer do projeto.
@@ -15,7 +15,7 @@ O Plano de Gerenciamento de Configuração deve ser mantido atualizado para refl
 - Mudança no padrão de versionamento. 
 
 
-### 2.	Organização
+## 2.	Organização
 
 #### 2.1 Identificação do documento
 Todos os itens de configuração (exceto o código fonte) devem se identificado conforme abaixo:

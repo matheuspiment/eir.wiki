@@ -4,6 +4,8 @@ O Eir é um projeto de um website para os cidadão da cidade de Goiânia-Goiás.
 
 Este sistema é desenvolvido por graduandos da Universidade Federal de Goiás, do curso de Bacharelado em Engenharia de Software. 
 
+O processo utilizado para desenvolver este projeto pode ser consultado [aqui](https://github.com/matheuspiment/eir/wiki/PRP_Processo-do-Projeto) ou no menu lateral.
+
 ## Equipe
 
 | Nome | E-mail | Git |

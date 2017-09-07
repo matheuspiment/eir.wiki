@@ -38,9 +38,9 @@ Com a formação de 5 integrantes no grupo o valor estimado para gasto com recur
 Em relação aos recursos material, foi considerado um aluguel de uma casa no Itatiaia, cada integrante do grupo necessita de um notebook com um custo médio de R$ 1.900,00, o custo de internet foi estimado de acordo com um plano de Banda Larga de 25 MB:
 
 * **Aluguel de espaço no Itatiaia**: R$ 500,00/mês x 4 meses = R$ 2.000,00
-* **Notebooks**: 1.900 x 5 = R$ 9.500,00
-Internet (25 MB/s): R$ 115,90/mês x 4 meses = R$ 463,60
-Custo Total Recursos Materias: 2.000,00 + 9.500,00 + 463,60 = R$ 11.963,60
+* **Notebooks**: 1.900 x 5 = R$ 9.500,00  
+* **Internet (25 MB/s):** R$ 115,90/mês x 4 meses = R$ 463,60  
+* **Custo Total Recursos Materias:** 2.000,00 + 9.500,00 + 463,60 = R$ 11.963,60
 
 **Custo Total:** 23.867,20 + 11.963,60 = R$ 35.830,80.
 

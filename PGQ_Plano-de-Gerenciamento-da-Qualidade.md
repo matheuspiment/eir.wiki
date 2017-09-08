@@ -44,7 +44,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 | **Coleta** | Responsável: Equipe da Qualidade. |
 | **Ferramentas** | Rubycritic ou sonar |
 | **Procedimentos** | Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas em uma tabela para acompanhar o software. |
-| **Análise** | Os resultados devem apresentar índices abaixo de 25, o que indica um código com pouquíssima duplicação de código e potencialmente manutenível. |
+| **Análise** | Os resultados devem apresentar índices abaixo de 30, o que indica um código com pouquíssima duplicação de código e potencialmente manutenível. |
 | **Providências** | Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código. |
 
 

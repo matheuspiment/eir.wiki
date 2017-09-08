@@ -48,14 +48,3 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 | **Providências** | Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código. |
 
 
-| Métrica | Cobertura de teste |
-|---------|--------------------|
-| **Objetivo da Medição** ||
-| **Descrição** ||
-| **Fórmula** ||
-| **Escala da Medição** ||
-| **Coleta** ||
-| **Procedimentos** ||
-| **Análise** ||
-| **Providências** ||
-

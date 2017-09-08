@@ -35,7 +35,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 | **Providências** | Caso a métrica esteja abaixo do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência deve interferir, participando do desenvolvimento de testes. |
 
 
-| Métrica | Cobertura de teste |
+| Métrica | Duplicações de Código |
 |---------|--------------------|
 | **Objetivo da Medição** | Garantir o reaproveitamento de código, reduzindo duplicação de código idêntico ou semelhante. |
 | **Descrição** | A análise estática também pode identificar código idêntico e semelhante. |

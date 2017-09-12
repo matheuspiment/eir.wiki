@@ -48,15 +48,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > 5. Definir Plano de Configuração
 > 6. Definir Plano Geral
 > 7. Definir Plano de Gerenciamento do Escopo
-> 8. Definir Plano de Gerenciamento de Risco
-> 9. Definir Plano de Gerenciamento de Recursos Humanos
-> 10. Definir Plano de Gerenciamento das Partes Interessadas
-> 11. Definir Plano de Gerenciamento das Comunicações
-> 12. Definir Plano de Gerenciamento de Aquisições
-> 13. Definir Plano de Gerenciamento dos Requisitos
-> 14. Definir Plano de Gerenciamento do Cronograma
-> 15. Definir Plano de Gerenciamento dos Custos
-> 16. Definir Plano de Gerenciamento da Qualidade  
+> 8. Definir Plano de Gerenciamento de Recursos Humanos
+> 9. Definir Plano de Gerenciamento das Comunicações
+> 10. Definir Plano de Gerenciamento do Cronograma 
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Visão do Sistema_  
@@ -66,15 +60,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > 2. Plano de Configuração
 > 3. Plano Geral
 > 4. Plano de Gerenciamento do Escopo
-> 5. Plano de Gerenciamento de Risco
-> 6. Plano de Gerenciamento de Recursos Humanos
-> 7. Plano de Gerenciamento das Partes Interessadas
-> 8. Plano de Gerenciamento das Comunicações
-> 9. Plano de Gerenciamento de Aquisições
-> 10. Plano de Gerenciamento dos Requisitos
-> 11. Plano de Gerenciamento do Cronograma
-> 12. Plano de Gerenciamento dos Custos
-> 13. Plano de Gerenciamento da Qualidade  
+> 5. Plano de Gerenciamento de Recursos Humanos
+> 6. Plano de Gerenciamento das Comunicações
+> 7. Plano de Gerenciamento do Cronograma 
 >
 > **Ferramentas:**
 > 1. Pacote Office  

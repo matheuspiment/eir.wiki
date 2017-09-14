@@ -17,7 +17,7 @@ Versão: 1.00
 >* Ajuste no processo de execução do projeto pode afetar o Plano Geral do Projeto, Termo de Abertura, Escopo do Sistema e o Cronograma.
 >* Sempre que ocorrer ajuste nos documentos citados acima os mesmos deveram ser atualizado.
 >* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informal quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação da Sprint, entre outras).
->* Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas.
+>* Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas e aprovadas por pelo menos 51% da equipe.
 
 
 # Papeis

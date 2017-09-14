@@ -2,19 +2,23 @@ Versão: 1.00
 
 # Propósito
 
-O propósito do processo é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto
+>O propósito do processo é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto
 
 # Definições
 
-* **Aderência ao cronograma:** _Acompanhar o que foi planejado, detectar problemas e corrigi-los._
-* **Não conformidade:** _Desvio em relação ao planejado._
-* **Stakeholder:** _uma pessoa ou grupo que tem interesse em uma empresa, negócio ou indústria._
+>* **Aderência ao cronograma:** _Acompanhar o que foi planejado, detectar problemas e corrigi-los._
+>* **Não conformidade:** _Desvio em relação ao planejado._
+>* **Stakeholder:** _uma pessoa ou grupo que tem interesse em uma empresa, negócio ou indústria._
 
 # Políticas
 
-As politicas estão contidas nos documentos abaixo:
-* [PCP-Plano de Configuração do Projeto](https://github.com/matheuspiment/eir/wiki/PCP_Plano-de-Configuração-do-Projeto);
-* [PGP-Plano Geral de Projeto](https://github.com/matheuspiment/eir/wiki/PGP_Plano-Geral-de-Projeto).
+>* Durante a execução do projeto deverá ser seguido o Plano de Configuração para nomear os artefatos.
+>* O processo de construção pode sofre alteração durante a sua execução do projeto caso seja identificado oportunidades de melhorias.
+>* Ajuste no processo de execução do projeto pode afetar o Plano Geral do Projeto, Termo de Abertura, Escopo do Sistema e o Cronograma.
+>* Sempre que ocorrer ajuste nos documentos citados acima os mesmos deveram ser atualizado.
+>* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informal quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação da Sprint, entre outras).
+>* Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas.
+
 
 # Papeis
 

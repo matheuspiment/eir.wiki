@@ -222,6 +222,7 @@ Versão: 1.00
 >> 6. Bizagi  
 >> 7. Astah 
 >> 8. IDE's
+>> 9. Rubycritic ou Sonar
 
 ---
 
@@ -250,6 +251,7 @@ Versão: 1.00
 >> 5. Wiki  
 >> 6. Bizagi  
 >> 7. Astah 
+>> 8. Rubycritic ou sonar
 
 ---
 

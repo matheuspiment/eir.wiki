@@ -13,7 +13,7 @@ Versão: 1.00
 # Políticas
 
 >* Durante a execução do projeto deverá ser seguido o Plano de Configuração para nomear os artefatos.
->* O processo de construção pode sofre alteração durante a sua execução do projeto caso seja identificado oportunidades de melhorias.
+>* O processo de construção pode sofre alteração durante a execução do projeto caso seja identificado oportunidades de melhorias as alterações devem ser documentadas (deverá apresentar justificativa) e aprovadas por pelo menos 75% da equipe.
 >* Ajuste no processo de execução do projeto pode afetar o Plano Geral do Projeto, Termo de Abertura, Escopo do Sistema e o Cronograma.
 >* Sempre que ocorrer ajuste nos documentos citados acima os mesmos deveram ser atualizado.
 >* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informal quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação da Sprint, entre outras).

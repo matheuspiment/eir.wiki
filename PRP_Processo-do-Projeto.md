@@ -22,7 +22,21 @@ Versão: 1.00
 
 # Papeis
 
-Os papeis estão descritos no [PGPI-Plano de Gerenciamento das Partes Interessadas](https://github.com/matheuspiment/eir/wiki/PGPI_Plano-de-Gerenciamento-das-Partes-Interessadas) e no [PGRH-Plano de Gerenciamento dos Recursos Humanos](https://github.com/matheuspiment/eir/wiki/PGRH_Plano-de-Gerenciamento-dos-Recursos-Humanos).
+>**Papel:** _Scrum Master_  
+>>**Responsabilidades:** _Assegurando que a equipe não se comprometa excessivamente com relação àquilo que é capaz de realizar durante um Sprint, Remover quaisquer obstáculos que sejam levantados pela equipe, Administrar e acompanhar a execução do projeto, Controlar o ambiente de desenvolvimento e 	Assegurar que os demais integrantes da equipe não se desviem das políticas e dos procedimentos do processo._   
+>
+>**Papel:** _Analista de Requisito_  
+>>**Responsabilidades:** _Analisar do problema dos usuários e stakeholders, Definir as necessidades dos mesmos, Definir as características funcionais e não funcionais do sistema, Documentação e gerência mudanças nos requisitos._  
+>
+>**Papel:**_Analista de Projeto_    
+>>**Responsabilidades:** _Criar  a estrutura do software a ser desenvolvido, Definir framework para ser usado na aplicação, Definir proposta de solução, Definir arquitetura, Identificar casos críticos no sistema, Documentar estrategia para casos críticos e Definir visão geral do sistema._    
+>
+>**Papel:** _Time/Equipe do Projeto_  
+>>**Responsabilidades:** _Desenvolver novas soluções, Auxiliar na definição do backlog da sprint, Implementação e correção de erros/defeitos no sistema, alto gerenciamento, Participar de reunião e apresentações de sprint e Propor melhoria no processo de desenvolvimento._  
+>
+>**Papel:** _Patrocinador_  
+>>**Responsabilidades:** _Fornecer requisitos, Validar sprint/produto, Definir Sprint através da priorização de requisito/historias de usuário._  
+
 
 # Métricas
 
@@ -40,199 +54,199 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 
 > **Atividade:** _Planejar Projeto_  
 > **Responsabilidades**
-> * **Realização:** _Scrum Master_
-> * **Colaboração:** _Equipe do Projeto_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Scrum Master_
+>> * **Colaboração:** _Equipe do Projeto_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Planejar o alcance do projeto  
-> 2. Estimar esforços, custos e tempo (Alto Nível)  
-> 3. Definir riscos do projeto (Alto Nível)  
-> 5. Definir Plano de Configuração  
-> 6. Definir Plano Geral  
-> 7. Definir Termo de Abertura 
+>> 1. Planejar o alcance do projeto  
+>> 2. Estimar esforços, custos e tempo (Alto Nível)  
+>> 3. Definir riscos do projeto (Alto Nível)  
+>> 5. Definir Plano de Configuração  
+>> 6. Definir Plano Geral  
+>> 7. Definir Termo de Abertura 
 >
 > **Pré-Condição:** _Receber uma solicitação_  
 > **Entradas:** _Não se aplica_  
 > **Critério de saída:** _Não se aplica_  
 > **Produtos:**  
-> 1. Termo de Abertura
-> 2. Plano de Configuração
-> 3. Plano Geral
+>> 1. Termo de Abertura
+>> 2. Plano de Configuração
+>> 3. Plano Geral
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
 
 ---
 
 > **Atividade:** _Definir Backlog_  
 > **Responsabilidades**
-> * **Realização:** _Analista de requisitos_
-> * **Colaboração:** _Equipe do Projeto_
-> * **Informação:** _Scrum Master_  
+>> * **Realização:** _Analista de requisitos_
+>> * **Colaboração:** _Equipe do Projeto_
+>> * **Informação:** _Scrum Master_  
 >
 > **Tarefas:**  
-> 1. Elaborar e aplicar entrevistas   
-> 2. Analisar e compreender as entrevistas  
-> 3. Documentar requisitos em forma de **Historias de Usuários**  
+>> 1. Elaborar e aplicar entrevistas   
+>> 2. Analisar e compreender as entrevistas  
+>> 3. Documentar requisitos em forma de **Historias de Usuários**  
 >
 > **Pré-Condição:** _Conclusão do Termo de Abertura_  
 > **Entradas:** _Não se aplica_  
 > **Critério de saída:** _Documentação concluída_  
 > **Produtos:**  
-> 1. Backlog definido (Documento de Histórias de Usuários)
+>> 1. Backlog definido (Documento de Histórias de Usuários)
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. GitHub  
-> 5. Wiki    
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. GitHub  
+>> 5. Wiki    
 
 ---
 
 > **Atividade:** _Definir Projeto Detalhado_  
 > **Responsabilidades**
-> * **Realização:** _Analista de Projeto_
-> * **Colaboração:** _Equipe do Projeto_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Analista de Projeto_
+>> * **Colaboração:** _Equipe do Projeto_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Compreender visão geral projeto  
-> 2. Documentar a visão geral do projeto  
-> 3. Detalhar casos críticos  
+>> 1. Compreender visão geral projeto  
+>> 2. Documentar a visão geral do projeto  
+>> 3. Detalhar casos críticos  
 >
 > **Pré-Condição:** _Finalização da etapa de definição de backlog_  
 > **Entradas:** _Documento de Histórias de Usuários_  
 > **Critério de saída:** _Não se aplica_  
 > **Produtos:**  
-> 1. Documento de Visão do Sistema  
+>> 1. Documento de Visão do Sistema  
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
-> 7. Astah   
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
+>> 7. Astah   
 
 ---
 
 > **Atividade:** _Definir Backlog da Sprint_  
 > **Responsabilidades**
-> * **Realização:** _Scrum Master_
-> * **Colaboração:** _Equipe do Projeto e Patrocinador_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Scrum Master_
+>> * **Colaboração:** _Equipe do Projeto e Patrocinador_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Realizar estimativas para as atividades do backlog  
-> 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
-> 3. Compreender as Historias selecionadas para a sprint  
-> 4. Atualizar Backlog do projeto  
+>> 1. Realizar estimativas para as atividades do backlog  
+>> 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
+>> 3. Compreender as Historias selecionadas para a sprint  
+>> 4. Atualizar Backlog do projeto  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Backlog do projeto_  
 > **Critério de saída:** _Backlog da Sprint e atualização do backlog do projeto_  
 > **Produtos:**  
-> 1. KanBan atualizado
+>> 1. KanBan atualizado
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
 
 ---
 
 > **Atividade:** _Desenvolver Backlog_  
 > **Responsabilidades**
-> * **Realização:** _Time (Equipe do Projeto)_
-> * **Colaboração:** _Scrum Master_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Time (Equipe do Projeto)_
+>> * **Colaboração:** _Scrum Master_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1 [a]. Cada desenvolvedor escolhe a tarefa no KanBan para desenvolver   
-> 1 [b]. Desenvolver tarefa escolhida  
-> 1 [c]. Atualiza KanBan  
-> 1 [d]. Gerenciar a equipe de desenvolvimento  
-> 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio   
+>> 1 [a]. Cada desenvolvedor escolhe a tarefa no KanBan para desenvolver   
+>> 1 [b]. Desenvolver tarefa escolhida  
+>> 1 [c]. Atualiza KanBan  
+>> 1 [d]. Gerenciar a equipe de desenvolvimento  
+>> 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio   
 >
 > **Pré-Condição:** _Ter o backlog da sprint definida_  
 > **Entradas:** _Quadro KanBan_  
 > **Critério de saída:** _Termino do período da sprint_  
 > **Produtos:**  
-> 1. Tarefas do backlog da sprint desenvolvidas  
+>> 1. Tarefas do backlog da sprint desenvolvidas  
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
-> 7. Astah 
-> 8. IDE's
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
+>> 7. Astah 
+>> 8. IDE's
 
 ---
 
 > **Atividade:** _Verificar/Avaliar a Execução da Sprint_  
 > **Responsabilidades**
-> * **Realização:** _Scrum Maste_
-> * **Colaboração:** _Equipe do Projeto_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Scrum Maste_
+>> * **Colaboração:** _Equipe do Projeto_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Avaliar a execução da sprint  
-> 2. Identificar e propor oportunidades de melhorias  
-> 3. Documentar os resultados da execução da sprint  
+>> 1. Avaliar a execução da sprint  
+>> 2. Identificar e propor oportunidades de melhorias  
+>> 3. Documentar os resultados da execução da sprint  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Artefatos gerados na execução da sprint_  
 > **Critério de saída:** _Não se aplica_  
 > **Produtos:**  
-> 1. Documento de Resultado da Sprint  
+>> 1. Documento de Resultado da Sprint  
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
-> 7. Astah 
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
+>> 7. Astah 
 
 ---
 
 > **Atividade:** _Validar Sprint_  
 > **Responsabilidades**
-> * **Realização:** _Scrum Master_
-> * **Colaboração:** _Equipe do Projeto e Patrocinador_
-> * **Informação:** _Não se aplica_  
+>> * **Realização:** _Scrum Master_
+>> * **Colaboração:** _Equipe do Projeto e Patrocinador_
+>> * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Validar a sprint  
-> 2 [a]. As tarefas validadas são marcadas como concluídas  
-> 2 [b]. As tarefas que não forem validadas retornarão ao backlog  
+>> 1. Validar a sprint  
+>> 2 [a]. As tarefas validadas são marcadas como concluídas  
+>> 2 [b]. As tarefas que não forem validadas retornarão ao backlog  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Sprint terminada_  
 > **Critério de saída:** _Não se aplica_  
 > **Produtos:**  
-> 1. Não se aplica  
+>> 1. Não se aplica  
 >
 > **Ferramentas:**
-> 1. Pacote Office  
-> 2. Google docs  
-> 3. Draw.io  
-> 4. GitHub  
-> 5. Wiki  
-> 6. Bizagi  
-> 7. Astah 
-> 8. IDE's
+>> 1. Pacote Office  
+>> 2. Google docs  
+>> 3. Draw.io  
+>> 4. GitHub  
+>> 5. Wiki  
+>> 6. Bizagi  
+>> 7. Astah 
+>> 8. IDE's

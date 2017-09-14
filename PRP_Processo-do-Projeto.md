@@ -24,16 +24,16 @@ Versão: 1.00
 
 >**Papel:** _Scrum Master_  
 >>**Responsabilidades:** _Assegurando que a equipe não se comprometa excessivamente com relação àquilo que é capaz de realizar durante um Sprint, Remover quaisquer obstáculos que sejam levantados pela equipe, Administrar e acompanhar a execução do projeto, Controlar o ambiente de desenvolvimento e 	Assegurar que os demais integrantes da equipe não se desviem das políticas e dos procedimentos do processo._   
->
+>---
 >**Papel:** _Analista de Requisito_  
 >>**Responsabilidades:** _Analisar do problema dos usuários e stakeholders, Definir as necessidades dos mesmos, Definir as características funcionais e não funcionais do sistema, Documentação e gerência mudanças nos requisitos._  
->
+>---
 >**Papel:**_Analista de Projeto_    
 >>**Responsabilidades:** _Criar  a estrutura do software a ser desenvolvido, Definir framework para ser usado na aplicação, Definir proposta de solução, Definir arquitetura, Identificar casos críticos no sistema, Documentar estrategia para casos críticos e Definir visão geral do sistema._    
->
+>---
 >**Papel:** _Time/Equipe do Projeto_  
 >>**Responsabilidades:** _Desenvolver novas soluções, Auxiliar na definição do backlog da sprint, Implementação e correção de erros/defeitos no sistema, alto gerenciamento, Participar de reunião e apresentações de sprint e Propor melhoria no processo de desenvolvimento._  
->
+> ---
 >**Papel:** _Patrocinador_  
 >>**Responsabilidades:** _Fornecer requisitos, Validar sprint/produto, Definir Sprint através da priorização de requisito/historias de usuário._  
 

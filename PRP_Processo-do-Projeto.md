@@ -30,7 +30,7 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 
 # Macro Fluxo
 
-![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/ProcessoCompleto%20(1).png)
+![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Processo%20Eir.png)
 
 # Atividades
 
@@ -41,11 +41,11 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Planejar o alcance do projeto
-> 2. Estimar esforços, custos e tempo (Alto Nível)
-> 3. Definir riscos do projeto (Alto Nível)
-> 5. Definir Plano de Configuração
-> 6. Definir Plano Geral
+> 1. Planejar o alcance do projeto  
+> 2. Estimar esforços, custos e tempo (Alto Nível)  
+> 3. Definir riscos do projeto (Alto Nível)  
+> 5. Definir Plano de Configuração  
+> 6. Definir Plano Geral  
 > 7. Definir Termo de Abertura 
 >
 > **Pré-Condição:** _Receber uma solicitação_  
@@ -73,9 +73,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Scrum Master_  
 >
 > **Tarefas:**  
-> 1. Elaborar e aplicar entrevistas  
-> 2. Analisar e compreender as entrevistas
-> 3. Documentar requisitos em forma de **Historias de Usuários**
+> 1. Elaborar e aplicar entrevistas   
+> 2. Analisar e compreender as entrevistas  
+> 3. Documentar requisitos em forma de **Historias de Usuários**  
 >
 > **Pré-Condição:** _Conclusão do Termo de Abertura_  
 > **Entradas:** _Não se aplica_  
@@ -98,9 +98,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Compreender visão geral projeto
-> 2. Documentar a visão geral do projeto
-> 3. Detalhar casos críticos
+> 1. Compreender visão geral projeto  
+> 2. Documentar a visão geral do projeto  
+> 3. Detalhar casos críticos  
 >
 > **Pré-Condição:** _Finalização da etapa de definição de backlog_  
 > **Entradas:** _Documento de Histórias de Usuários_  
@@ -127,9 +127,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 >
 > **Tarefas:**  
 > 1. Realizar estimativas para as atividades do backlog  
-> 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)
-> 3. Compreender as Historias selecionadas para a sprint
-> 4. Atualizar Backlog do projeto
+> 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
+> 3. Compreender as Historias selecionadas para a sprint  
+> 4. Atualizar Backlog do projeto  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Backlog do projeto_  
@@ -154,11 +154,11 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1 [a]. Cada desenvolvedor escolhe a tarefa no KanBan para desenvolver 
-> 1 [b]. Desenvolver tarefa escolhida
-> 1 [c]. Atualiza KanBan
-> 1 [d]. Gerenciar a equipe de desenvolvimento
-> 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio  
+> 1 [a]. Cada desenvolvedor escolhe a tarefa no KanBan para desenvolver   
+> 1 [b]. Desenvolver tarefa escolhida  
+> 1 [c]. Atualiza KanBan  
+> 1 [d]. Gerenciar a equipe de desenvolvimento  
+> 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio   
 >
 > **Pré-Condição:** _Ter o backlog da sprint definida_  
 > **Entradas:** _Quadro KanBan_  
@@ -185,9 +185,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Avaliar a execução da sprint
-> 2. Identificar e propor oportunidades de melhorias
-> 3. Documentar os resultados da execução da sprint
+> 1. Avaliar a execução da sprint  
+> 2. Identificar e propor oportunidades de melhorias  
+> 3. Documentar os resultados da execução da sprint  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Artefatos gerados na execução da sprint_  
@@ -213,9 +213,9 @@ As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunica�
 > * **Informação:** _Não se aplica_  
 >
 > **Tarefas:**  
-> 1. Validar a sprint
-> 2 [a]. As tarefas validadas são marcadas como concluídas
-> 2 [b]. As tarefas que não forem validadas retornarão ao backlog
+> 1. Validar a sprint  
+> 2 [a]. As tarefas validadas são marcadas como concluídas  
+> 2 [b]. As tarefas que não forem validadas retornarão ao backlog  
 >
 > **Pré-Condição:** _Não se aplica_  
 > **Entradas:** _Sprint terminada_  

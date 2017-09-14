@@ -44,11 +44,14 @@ As métricas estão contidas no [PGQ-Plano de Gerenciamento da Qualidade](https:
 
 # Comunicações
 
-As comunicações estão descritos no [PGCO-Plano de Gerenciamento das Comunicações](https://github.com/matheuspiment/eir/wiki/PGCO_Plano-de-Gerenciamento-das-Comunicações)
+>* As comunicações podem ocorre a qualquer momento e de forma informal, ou seja, não há necessidade de registro para comprovarem que as mesmas ocorreram, subi-entente que as comunicações ocorrem a todo momento em um processo de desenvolvimento ágil e que a efetividade das mesmas são mais relevantes que o seu registro.   
+>* As comunicações ocorreram nas ferramentas descritas abaixo.  
+>  
+> ![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Comunicações.PNG)
 
 # Macro Fluxo
 
-![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Processo%20Eir.png)
+> ![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Processo%20Eir.png)
 
 # Atividades
 

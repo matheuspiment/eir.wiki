@@ -54,6 +54,7 @@ Versão: 1.00
 | **Análise** |“Dentro do esperado” dado por CoberturaTeste > 50%; “Fora do planejado” dado por CoberturaTeste < 50%|
 | **Providências** | Caso a métrica esteja abaixo do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência deve interferir, participando do desenvolvimento de testes. |
 
+---
 
 | Métrica | Duplicações de Código |
 |---------|--------------------|

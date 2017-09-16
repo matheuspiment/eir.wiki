@@ -47,7 +47,7 @@ Versão: 1.00
 >Neste projeto serão utilizadas as duas metodologias ágeis de forma conjunta, onde serão utilizadas as melhores práticas do Scrum e algumas do XP. **SCRUM** mais como um framework gerencial e o **XP** para desenvolve menos esses aspectos e foca mais em boas práticas de engenharia de software.
 >  
 > * As reuniões diárias do scrum não irão acontecer, pois será implementada a programação em pares do XP onde a dúvida ou impedimento será resolvida com seu par.  
-> * Serão acrescentados mais papeis que o definido pelo scrum para atender a necessidade de coleta de requisitos e projeto detalhado do sistema.  
+> * Serão acrescentados mais papeis que o definido pelo scrum para atender a necessidade de coleta de requisitos e projeto detalhado do sistema, assim atender as boas praticas de Engenharia de Software propostas pelo XP.  
 > * Será adotado a pratica de teste definida no XP.  
 
 

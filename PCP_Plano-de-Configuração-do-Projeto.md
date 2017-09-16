@@ -62,20 +62,9 @@ O número de versão dos artefatos muda de acordo com as regras descritas a segu
 | Acrônimos | Significado |
 |:---------------:|:-----------:|
 | PCP | Plano de Configuração do Projeto |
-| TAR | Termo de Abertura |
-| PGP | Plano Geral de Projeto   |
-| PGE | Plano de Gerenciamento do Escopo |
-| PGC | Plano de Gerenciamento do Cronograma |
-| PGR | Plano de Gerenciamento dos Riscos |
-| PGA | Plano de Gerenciamento das Aquisições |
-| PGCO | Plano de Gerenciamento das Comunicações |
-| PGCT | Plano de Gerenciamento dos Custos |
-| PGQ | Plano de Gerenciamento da Qualidade |
-| PGPI | Plano de Gerenciamento das Partes Interessadas |
-| PGRH | Plano de Gerenciamento dos Recursos Humanos |
-| PGRQ | Plano de Gerenciamento dos Requisitos |
-| DV | Documento de Visão |
-| ECS | Especificação dos Casos de Uso |
+| TAP | Termo de Abertura do Projeto |
+| DRQ | Documento de Requisitos |
+| DVS | Documento de Visão |
 | ECT | Especificação dos Casos de Testes |
 | DPS | Documento de Planejamento da Sprint |
 | DPR | Documento de Processo da Sprint |

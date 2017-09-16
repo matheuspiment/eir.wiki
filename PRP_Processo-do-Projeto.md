@@ -2,40 +2,40 @@ Versão: 1.00
 
 # Propósito
 
->O propósito do processo é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto
+>O propósito do processo é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto.
 
 # Definições
 
->* **Aderência ao cronograma:** _Acompanhar o que foi planejado, detectar problemas e corrigi-los._
+>* **Aderência ao cronograma:** _Acompanhar o que foi planejado, detectar problemas e corrigí-los._
 >* **Não conformidade:** _Desvio em relação ao planejado._
->* **Stakeholder:** _uma pessoa ou grupo que tem interesse em uma empresa, negócio ou indústria._
+>* **Stakeholder:** _Pessoa ou grupo que tem interesse em uma empresa, negócio ou indústria._
 
 # Políticas
 
 >* Durante a execução do projeto deverá ser seguido o Plano de Configuração para nomear os artefatos.
->* O processo de construção pode sofre alteração durante a execução do projeto caso seja identificado oportunidades de melhorias as alterações devem ser documentadas (deverá apresentar justificativa) e aprovadas por pelo menos 75% da equipe.
->* Ajuste no processo de execução do projeto pode afetar o Plano Geral do Projeto, Termo de Abertura, Escopo do Sistema e o Cronograma.
->* Sempre que ocorrer ajuste nos documentos citados acima os mesmos deveram ser atualizado.
->* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informal quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação da Sprint, entre outras).
+>* O processo de construção pode sofrer alteração durante a execução do projeto. Caso seja identificado oportunidades de melhorias, as alterações devem ser documentadas (deverá apresentar justificativa) e aprovadas por pelo menos 75% da equipe.
+>* Ajustar o processo de execução do projeto pode afetar o Plano Geral do Projeto, o Termo de Abertura, o Escopo do Sistema e o Cronograma.
+>* Sempre que ocorrer ajuste nos documentos citados acima os mesmos deverão ser atualizados.
+>* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informais quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação do Sprint, entre outras).
 >* Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas e aprovadas por pelo menos 51% da equipe.
 
 
-# Papeis
+# Papéis e Responsabilidades
 
 >**Papel:** _Scrum Master_  
->>**Responsabilidades:** _Assegurando que a equipe não se comprometa excessivamente com relação àquilo que é capaz de realizar durante um Sprint, Remover quaisquer obstáculos que sejam levantados pela equipe, Administrar e acompanhar a execução do projeto, Controlar o ambiente de desenvolvimento e 	Assegurar que os demais integrantes da equipe não se desviem das políticas e dos procedimentos do processo._   
+>>**Responsabilidades:** _Assegura que a equipe não se comprometa excessivamente com relação aquilo que é capaz de realizar durante um Sprint. Mitiga e resolve quaisquer obstáculos que sejam levantados pela equipe. Administra e acompanha a execução do projeto. Controla o ambiente de desenvolvimento. Assegura que os demais integrantes da equipe não se desviem das políticas e dos procedimentos do processo._   
 >---
 >**Papel:** _Analista de Requisito_  
->>**Responsabilidades:** _Analisar do problema dos usuários e stakeholders, Definir as necessidades dos mesmos, Definir as características funcionais e não funcionais do sistema, Documentação e gerência mudanças nos requisitos._  
+>>**Responsabilidades:** _Analisa o problema dos usuários e stakeholders. Define as necessidades dos mesmos. Define as características funcionais e não funcionais do sistema. Documenta e gerencia mudanças nos requisitos._  
 >---
 >**Papel:**_Analista de Projeto_    
->>**Responsabilidades:** _Criar  a estrutura do software a ser desenvolvido, Definir framework para ser usado na aplicação, Definir proposta de solução, Definir arquitetura, Identificar casos críticos no sistema, Documentar estrategia para casos críticos e Definir visão geral do sistema._    
+>>**Responsabilidades:** _Cria  a estrutura do software a ser desenvolvido. Define o framework a ser usado na aplicação. Define a proposta de solução. Define a arquitetura. Identifica os casos críticos no sistema. Documenta a estratégia para situações críticas. Define visão geral do sistema._    
 >---
 >**Papel:** _Time/Equipe do Projeto_  
->>**Responsabilidades:** _Desenvolver novas soluções, Auxiliar na definição do backlog da sprint, Implementação e correção de erros/defeitos no sistema, alto gerenciamento, Participar de reunião e apresentações de sprint e Propor melhoria no processo de desenvolvimento._  
+>>**Responsabilidades:** _Desenvolve novas soluções para o projeto. Auxilia na definição do backlog do projeto. Executa as atividades definitas no Sprint. Corrige erros/defeitos no sistema. Gerencia as atividades realizadas no Sprint. Participa das reuniões referentes ao Sprint. Propõe melhorias no processo de desenvolvimento._  
 > ---
 >**Papel:** _Patrocinador_  
->>**Responsabilidades:** _Fornecer requisitos, Validar sprint/produto, Definir Sprint através da priorização de requisito/historias de usuário._  
+>>**Responsabilidades:** _Fornece requisitos. Valida o sprint/produto. Define o Sprint através da priorização de requisito/historias de usuário._  
 
 
 # Métricas
@@ -70,7 +70,7 @@ Versão: 1.00
 
 # Comunicações
 
->* As comunicações podem ocorre a qualquer momento e de forma informal, ou seja, não há necessidade de registro para comprovarem que as mesmas ocorreram, subi-entente que as comunicações ocorrem a todo momento em um processo de desenvolvimento ágil e que a efetividade das mesmas são mais relevantes que o seu registro.   
+>* As comunicações podem ocorre a qualquer momento e de forma informal, ou seja, não há necessidade de registro para comprovarem que as mesmas ocorreram, subentende-se que as comunicações ocorrem a todo momento em um processo de desenvolvimento ágil e que a efetividade das mesmas são mais relevantes que o seu registro.   
 >* As comunicações ocorreram nas ferramentas descritas abaixo.  
 >  
 > ![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Comunicações.PNG)

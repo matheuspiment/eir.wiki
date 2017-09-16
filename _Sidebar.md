@@ -2,5 +2,5 @@
 * [Home](https://github.com/matheuspiment/eir/wiki)
 * [PRP-Processo do Projeto](https://github.com/matheuspiment/eir/wiki/PRP_Processo-do-Projeto)
 ---
-**Projeto - Inicio**
-[TAP- Termo de Abertura do Projeto](https://github.com/matheuspiment/eir/wiki/TAR_Termo-de-Abertura)
+# **Projeto - Inicio**
+* [TAP- Termo de Abertura do Projeto](https://github.com/matheuspiment/eir/wiki/TAR_Termo-de-Abertura)

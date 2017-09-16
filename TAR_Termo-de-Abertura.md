@@ -22,7 +22,7 @@ Outro risco é o fato das tecnologias que serão utilizadas no desenvolvimento d
 
 ## 5. Resumo do Cronograma
 
-O projeto coincide com o da disciplina Métodos e Ferramentas de Engenharia de Software. Dessa maneira tem seu início no dia 21 de Agosto e fim no dia 11 de Dezembro. O cronograma é dividido em dois períodos: o primeiro de 53 dias em que se estabelece uma visão tradicional sobre as atividades às serem realizadas, e o segundo de 60 dias em que se adota uma perspectiva ágil no desenvolvimento, totalizando 113 dias de projeto.
+O projeto coincide com o da disciplina Métodos e Ferramentas de Engenharia de Software. Dessa maneira tem seu início no dia 21 de Agosto e fim no dia 11 de Dezembro.  
 
 ## 6. Resumo do Orçamento
 

@@ -19,6 +19,37 @@ Versão: 1.00
 >* Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informais quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação do Sprint, entre outras).
 >* Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas e aprovadas por pelo menos 51% da equipe.
 
+# Ciclo de Vida do Projeto
+>A engenharia de software utiliza-se de metodologias, métodos e ferramentas visando agregar valor ao produto desenvolvido e produzir uma solução dos problemas inerentes tanto ao processo de desenvolvimento como ao produto de software. Com isso a engenharia de software não trata apenas de código e sim de todos os artefatos produzidos para gerir e promover uma qualidade aceitável ao produto, a Engenharia de Software passou a adotar metodologias de desenvolvimento para projetos.  
+>
+>Hoje em dia uma das metodologias mais utilizadas e a metodologia ágil.  
+>
+> ## Ágil  
+>
+>Os métodos ágeis surgiram para sanar problemas existentes nas metodologias tradicionais.Em meados de 2001 vários especialistas em processos de desenvolvimento de software se reuniram nos EUA, para tentar melhorar o desempenho de seus processos.
+>  
+>Assim surgiu o manifesto ágil, que valorizar:  
+>
+> **Indivíduos e interação** mais que **processos e ferramentas**;  
+> **Software em funcionamento** mais que **documentação abrangente**;  
+> **Colaboração com o cliente** mais que **negociação de contratos**.  
+>
+>As metodologias ágeis utilizam-se de Users Stories ao invés de casos de uso. As duas metodologias ágeis serão abordadas no projeto são: O Scrum e o XP.  
+>  
+> ### Scrum  
+>  
+>Scrum é uma metodologia ágil de desenvolvimento de software. A principal características do mesmo é a divisão do projeto em ciclos chamados de Sprints, que são curtas, ao invés de Iterações, que são bem mais longas. A Sprint representa uma box no qual um conjunto de atividades devem ser executadas.  
+>  
+> ### Extreme Programming – XP  
+>  
+>A metodologia Extreme Programming (XP) é uma metodologia ágil focada no desenvolvimento rápido do projeto e visa garantir a satisfação do cliente, tendo como principais valores: Comunicação pessoal com o cliente, simplicidade, feedback e coragem. Sua principal característica é a programação em pares onde dois programadores juntam-se para implementar as users stories.  
+>  
+>Neste projeto serão utilizadas as duas metodologias ágeis de forma conjunta, onde serão utilizadas as melhores práticas do Scrum e algumas do XP. **SCRUM** mais como um framework gerencial e o **XP** para desenvolve menos esses aspectos e foca mais em boas práticas de engenharia de software.
+>  
+> * As reuniões diárias do scrum não irão acontecer, pois será implementada a programação em pares do XP onde a dúvida ou impedimento será resolvida com seu par.  
+> * Serão acrescentados mais papeis que o definido pelo scrum para atender a necessidade de coleta de requisitos e projeto detalhado do sistema.  
+> * Será adotado a pratica de teste definida no XP.  
+
 
 # Papéis e Responsabilidades
 
@@ -92,16 +123,14 @@ Versão: 1.00
 >> 2. Estimar esforços, custos e tempo (Alto Nível)  
 >> 3. Definir riscos do projeto (Alto Nível)  
 >> 5. Definir Plano de Configuração  
->> 6. Definir Plano Geral  
->> 7. Definir Termo de Abertura 
+>> 6. Definir Termo de Abertura 
 >
 > **Pré-Condição:** _Receber uma solicitação_  
 > **Entradas:** _Não se aplica_  
 > **Critério de saída:** _Não se aplica_  
 > **Produtos:**  
 >> 1. Termo de Abertura
->> 2. Plano de Configuração
->> 3. Plano Geral
+>> 2. Plano de Configuração  
 >
 > **Ferramentas:**
 >> 1. Pacote Office  

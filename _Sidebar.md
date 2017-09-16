@@ -3,4 +3,6 @@
 * [PRP-Processo do Projeto](https://github.com/matheuspiment/eir/wiki/PRP_Processo-do-Projeto)
 ---
 # **Projeto - Inicio**
-* [TAP- Termo de Abertura do Projeto](https://github.com/matheuspiment/eir/wiki/TAR_Termo-de-Abertura)
+* [TAP - Termo de Abertura do Projeto](https://github.com/matheuspiment/eir/wiki/TAR_Termo-de-Abertura)
+
+* [PCP - Plano de Configuração do Projeto](https://github.com/matheuspiment/eir/wiki/PCP_Plano-de-Configuração-do-Projeto)

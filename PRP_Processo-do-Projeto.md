@@ -229,7 +229,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 **Tarefas:**  
 1 [a]. Cada desenvolvedor escolhe a tarefa no KanBan para desenvolver   
-1 [b]. Desenvolver tarefa escolhida  
+1 [b]. Desenvolver tarefa escolhida incluir construir os teste unitários e o código fonte referente a tarefa selecionada/escolhida   
 1 [c]. Atualiza KanBan  
 1 [d]. Gerenciar a equipe de desenvolvimento  
 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio   

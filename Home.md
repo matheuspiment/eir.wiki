@@ -1,4 +1,4 @@
-## Bem vindo à Wiki do Projeto Eir (Deusa da Cura)!
+## Bem vindo à Wiki do Projeto Eir!
 
 O Eir é um projeto de um website para os cidadão da cidade de Goiânia-Goiás. O projeto tem como finalidade  facilitar o acesso à informação de disponibilidade de medicamentos em Unidades Básicas de Saúde, Hospitais e Farmácias de Alto Custo da Prefeitura Municipal de Goiânia ­ GO.
 

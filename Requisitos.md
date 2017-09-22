@@ -34,9 +34,17 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
   
 **reqSis<Número do Requisito>**  
 Eu, como Usuário/Cidadão, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso.  
-_Para pesquisar por medicamentos não é necessário que o Usuário/cidadão tenha feito o cadastro no sistema._
+_Para pesquisar por medicamentos não é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema. A pesquisa vai lista os medicamentos e seus similares, informando também sua disponibilidade (disponível ou em falta) e o nome e telefone da farmácia._
   
 **reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo pesquisar por farmacias no sistema, para saber horário de atendimento e funcionamento das unidades.  
-_Para pesquisar por farmacias não é necessário que o Usuário/cidadão tenha feito o cadastro no sistema._
+Eu, como Usuário/Cidadão, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.  
+_Para pesquisar por farmácias não é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema._
+  
+**reqSis<Número do Requisito>**  
+Eu, como Usuário/Cidadão, desejo solicitar medicamentos, quando estes estiverem em falta nas unidades de saúde para posteriormente ser informado quando a medicação estiver disponível e poder receber minha medicação.  
+_Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema._
+  
+**reqSis<Número do Requisito>**  
+Eu, como Usuário/Cidadão, desejo reservar medicamentos, quando estes estiverem disponíveis nas unidades de saúde para posteriormente poder receber minha medicação.  
+_Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema. Após reservar medicamento o usuário/cidadão tem **XX** disas úteis para buscar sua medicação, após o termino desse período se o usuário não for buscar sua medicação a reserva é cancelada._
   

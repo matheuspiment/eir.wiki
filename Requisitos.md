@@ -32,3 +32,11 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
 Eu, como Usuário/Cidadão, desejo manter (cadastrar, atualizar e remover) o meu cadastro no sistema, para fazer uso de todas as funcionalidades que o EIR oferece pelo tempo que eu julgar conveniente, podendo atualizar meus dados pessoais sempre que necessário.  
 _<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
   
+**reqSis<Número do Requisito>**  
+Eu, como Usuário/Cidadão, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso.  
+_Para pesquisar por medicamentos não é necessário que o Usuário/cidadão tenha feito o cadastro no sistema._
+  
+**reqSis<Número do Requisito>**  
+Eu, como Usuário/Cidadão, desejo pesquisar por farmacias no sistema, para saber horário de atendimento e funcionamento das unidades.  
+_Para pesquisar por farmacias não é necessário que o Usuário/cidadão tenha feito o cadastro no sistema._
+  

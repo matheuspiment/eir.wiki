@@ -72,4 +72,12 @@ Eu, como Usuário/Cidadão, desejo reservar medicamentos, quando estes estiverem
 _Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema. Após reservar medicamento o usuário/cidadão tem **XX** disas úteis para buscar sua medicação, após o termino desse período se o usuário não for buscar sua medicação a reserva é cancelada._
   
 **reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo que o sistema ofereça uma área onde eu possa tirar minhas duvidas sobre como proceder para obter minha medicação. 
+Eu, como Usuário/Cidadão, desejo que o sistema ofereça uma área onde eu possa tirar minhas duvidas sobre como proceder para obter minha medicação.  
+  
+**reqSis<Número do Requisito>**   
+  
+Entregar - Vínculo com o cliente (dar baixa no estoque).  
+Lista com as reservas  
+Lista para solicitação  
+Relatórios Gerenciais  
+Relatórios Administrativos  

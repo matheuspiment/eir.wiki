@@ -1,4 +1,27 @@
-# Estórias de Usuários
+# Users Stories
+
+### US#001
+
+**User Story**  
+Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de Unidades de Saúde no sistema.
+
+**Critérios de Aceitação**
+* Só o administrador pode manter unidades de saúde no sistema.
+* Não pode cadastrar uma Unidade de Saúde mais de uma vez.
+* Não pode haver campos em brancos em uma da Unidade de Saúde. 
+
+**Dados para cadastro**  
+_<Nome, Endereço, Telefone e E-mail>._
+ 
+
+### US#002
+
+**User Story**  
+Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema.
+
+
+
+
 **reqSis<Número do Requisito>**  
 Eu, como Gestor da Farmácia **(Administrador tbm)**, desejo manter (cadastrar, atualizar e remover) o cadastro da minha farmácia (Unidade de saúde que sou responsável) no sistema, para fazer uso das funcionalidades que o EIR oferece pelo tempo que eu julgar conveniente, podendo atualizar os dados da unidades sempre que necessário.  
 _<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._

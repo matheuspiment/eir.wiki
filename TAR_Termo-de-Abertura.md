@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.05
 
 ## 1. Introdução
 

@@ -1,4 +1,8 @@
+Versão: 1.06
+
 # Users Stories
+
+[Backlog clique aqui.](https://docs.google.com/spreadsheets/d/1iyCQYKlM6Xq0aQrJiF0javmfrdUh_1n-hzA0hRIXnzg/edit?usp=sharing)
 
 ### US#001
 
@@ -236,7 +240,7 @@ _Não se aplica_
 
 **User Story**  
  
-Eu, Administrador desejo que o sistema apresente relatórios Administrativos. 
+Eu, como Administrador desejo que o sistema apresente relatórios Administrativos. 
 
 **Critérios de Aceitação**
 * Não se aplica.

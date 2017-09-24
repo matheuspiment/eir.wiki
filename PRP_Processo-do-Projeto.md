@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Propósito
 
@@ -140,7 +140,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 ---
 
-**Atividade:** _Definir Backlog_  
+**Atividade:** _Definir Product Backlog_  
 **Responsabilidades**
 * **Realização:** _Analista de requisitos_
 * **Colaboração:** _Equipe do Projeto_
@@ -149,13 +149,13 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Tarefas:**  
 1. Elaborar e aplicar entrevistas   
 2. Analisar e compreender as entrevistas  
-3. Documentar requisitos em forma de **Historias de Usuários**  
+3. Documentar requisitos em forma de **Histórias de Usuários**  
 
 **Pré-Condição:** _Conclusão do Termo de Abertura_  
 **Entradas:** _Não se aplica_  
 **Critério de saída:** _Documentação concluída_  
 **Produtos:**  
-1. Backlog definido (Documento de Histórias de Usuários)
+1. Product Backlog definido (Documento de Histórias de Usuários)
 
 **Ferramentas:**
 1. Pacote Office  
@@ -176,7 +176,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 2. Documentar a visão geral do projeto  
 3. Detalhar casos críticos  
 
-**Pré-Condição:** _Finalização da etapa de definição de backlog_  
+**Pré-Condição:** _Finalização da etapa de definição do product backlog_  
 **Entradas:** _Documento de Histórias de Usuários_  
 **Critério de saída:** _Não se aplica_  
 **Produtos:**  
@@ -193,21 +193,21 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 ---
 
-**Atividade:** _Definir Backlog da Sprint_  
+**Atividade:** _Definir Sprint Backlog_  
 **Responsabilidades**
 * **Realização:** _Scrum Master_
 * **Colaboração:** _Equipe do Projeto e Patrocinador_
 * **Informação:** _Não se aplica_  
 
 **Tarefas:**  
-1. Realizar estimativas para as atividades do backlog  
+1. Realizar estimativas para as atividades do sprint backlog  
 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
-3. Compreender as Historias selecionadas para a sprint  
-4. Atualizar Backlog do projeto  
+3. Compreender as Histórias de usuários selecionadas para a sprint  
+4. Atualizar Product Backlog
 
 **Pré-Condição:** _Não se aplica_  
-**Entradas:** _Backlog do projeto_  
-**Critério de saída:** _Backlog da Sprint e atualização do backlog do projeto_  
+**Entradas:** _Product Backlog_  
+**Critério de saída:** _Sprint Backlog definido e Sprint Backlog atualizado_  
 **Produtos:**  
 1. KanBan atualizado
 
@@ -221,7 +221,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 ---
 
-**Atividade:** _Desenvolver Backlog_  
+**Atividade:** _Desenvolver atividades do Sprint Backlog_  
 **Responsabilidades**
 * **Realização:** _Time (Equipe do Projeto)_
 * **Colaboração:** _Scrum Master_
@@ -234,11 +234,11 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 1 [d]. Gerenciar a equipe de desenvolvimento  
 2. Realizar as atividades 1 em um loop até que o KanBan esteja vazio   
 
-**Pré-Condição:** _Ter o backlog da sprint definida_  
+**Pré-Condição:** _Ter o sprint backlog definido_  
 **Entradas:** _Quadro KanBan_  
-**Critério de saída:** _Termino do período da sprint_  
+**Critério de saída:** _Término do período da sprint_  
 **Produtos:**  
-1. Tarefas do backlog da sprint desenvolvidas  
+1. Tarefas do sprint backlog desenvolvidas  
 
 **Ferramentas:**
 1. Pacote Office  
@@ -255,7 +255,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 **Atividade:** _Verificar/Avaliar a Execução da Sprint_  
 **Responsabilidades**
-* **Realização:** _Scrum Maste_
+* **Realização:** _Scrum Master_
 * **Colaboração:** _Equipe do Projeto_
 * **Informação:** _Não se aplica_  
 
@@ -291,7 +291,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Tarefas:**  
 1. Validar a sprint  
 2 [a]. As tarefas validadas são marcadas como concluídas  
-2 [b]. As tarefas que não forem validadas retornarão ao backlog  
+2 [b]. As tarefas que não forem validadas retornarão no próximo sprint backlog  
 
 **Pré-Condição:** _Não se aplica_  
 **Entradas:** _Sprint terminada_  

@@ -8,3 +8,5 @@
 * [PCP - Plano de Configuração do Projeto](https://github.com/matheuspiment/eir/wiki/PCP_Plano-de-Configuração-do-Projeto)
 
 * [DRQ - Documento de Requisitos](https://github.com/matheuspiment/eir/wiki/DRQ_Documento-de-Requisitos)
+
+* [DVS - Documento de Visão](https://github.com/matheuspiment/eir/wiki/DVS_Documento-de-Visão)

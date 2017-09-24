@@ -1,4 +1,4 @@
-Versão: 1.01
+Versão: 1.02
 
 ## 1. Introdução
 
@@ -9,7 +9,7 @@ Este documento tem como objetivo criar um padrão a ser seguido por todos os mem
 Este Plano de Configuração é destinado para todos os integrantes do projeto Eir, e abrange todo o controle e gerenciamento da configuração do projeto.
 
 #### 1.3 Evolução
-O Plano de Gerenciamento de Configuração deve ser mantido atualizado para refletir o planejamento corrente. Dessa forma, as seguintes situações representam gatinhos para atualização e aprovação de um novo plano:
+O Plano de Gerenciamento de Configuração deve ser mantido atualizado para refletir o planejamento corrente. Dessa forma, as seguintes situações representam gatilhos para atualização e aprovação de um novo plano:
 - Mudanças nos itens de configuração;
 - Mudança na identificação dos arquivos;
 - Mudança no padrão de versionamento. 
@@ -18,7 +18,7 @@ O Plano de Gerenciamento de Configuração deve ser mantido atualizado para refl
 ## 2.	Organização
 
 #### 2.1 Identificação do documento
-Todos os itens de configuração (exceto o código fonte) devem se identificado conforme abaixo:
+Todos os itens de configuração (exceto o código fonte) devem ser identificados conforme abaixo:
 <p>
    ACRÔNIMO-Nome do Documento
    </p>

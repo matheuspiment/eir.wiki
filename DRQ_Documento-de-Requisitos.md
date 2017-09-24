@@ -12,72 +12,236 @@ Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o 
 
 **Dados para cadastro**  
 _<Nome, Endereço, Telefone e E-mail>._
- 
+
+--- 
 
 ### US#002
 
 **User Story**  
-Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema.
+Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.  
 
+**Critérios de Aceitação**  
+* Só o administrador pode funcionários das unidades de saúde no sistema.  
 
+**Dados para cadastro**    
+_<Nome, cpf, matricula, Endereço, Telefone, E-mail, função, data de admissão, outros>._  
 
+---
 
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia **(Administrador tbm)**, desejo manter (cadastrar, atualizar e remover) o cadastro da minha farmácia (Unidade de saúde que sou responsável) no sistema, para fazer uso das funcionalidades que o EIR oferece pelo tempo que eu julgar conveniente, podendo atualizar os dados da unidades sempre que necessário.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+### US#003
 
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia, desejo manter (cadastrar, atualizar e remover) o cadastro dos funcionários da minha farmácia (Unidade de saúde que sou responsável) no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+**User Story** 
 
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia, desejo pesquisar por pacientes cadastrados no sistema, para confirmar dados e a entrega de medicamentos solicitados/reservados.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
-  
-**Estoque:**  
-  
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia **(Administrador tbm)**, desejo manter (cadastrar, atualizar e remover) as categorias de medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+Eu, como Administrador, desejo pesquisar por pacientes cadastrados no sistema, para confirmar dados e a entrega de medicamentos solicitados/reservados.  
 
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia, desejo manter (cadastrar, atualizar e remover) os medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde e manter a quantidade de cada medicamento sempre atualizada com sua disponibilidade.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+**Critérios de Aceitação**
+* Só o administrador e atendente pode acessar as informações.   
 
-**reqSis<Número do Requisito>**  
-Eu, como Gestor da Farmácia, desejo consultar o inventário de estoque da minha farmácia (Unidade de saúde que sou responsável) no sistema, para estar ciente da quantidade de medicamentos que tenho disponível.  
-_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
-
-
-**Usuário/Cidadão:**  
-  
-**reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo manter (cadastrar, atualizar e remover) o meu cadastro no sistema, para fazer uso de todas as funcionalidades que o EIR oferece pelo tempo que eu julgar conveniente, podendo atualizar meus dados pessoais sempre que necessário.  
+**Dados para cadastro**   
 _<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
   
-**reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso.  
-_Para pesquisar por medicamentos não é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema. A pesquisa vai lista os medicamentos e seus similares, informando também sua disponibilidade (disponível ou em falta) e o nome e telefone da farmácia._
+---
+
+### US#004
+
+**User Story** 
+ 
+Eu, como Administrador, desejo manter (cadastrar, atualizar e remover) as categorias de medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde. 
+
+**Critérios de Aceitação**
+* Só o administrador pode manter as categorias de medicamentos. 
+* Não é permitido ter categorias de medicamentos em branco.  
+
+**Dados para cadastro**   
+_<Conforme leis vigentes>._
+
+---
+
+### US#005
+
+**User Story** 
+ 
+Eu, como Atendente, desejo manter (cadastrar, atualizar e remover) os medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde e manter a quantidade de cada medicamento sempre atualizada com sua disponibilidade.  
+
+**Critérios de Aceitação**
+* Os medicamentos devem ser cadastrado e apresentado na lista de disponíveis, ou retirados da lista caso seja removido. 
+* Não é permitido ter campos em branco.  
+
+**Dados para cadastro**   
+_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+
+---
+
+### US#006
+
+**User Story** 
+ 
+Eu, como Atendente, desejo consultar o inventário de estoque da minha farmácia (Unidade de saúde que sou responsável) no sistema, para estar ciente da quantidade de medicamentos que tenho disponível.  
+
+**Critérios de Aceitação**
+* Não se aplica.  
+
+**Dados para cadastro**  
+_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._
+
+---
+
+### US#007
+
+**User Story** 
+
+Eu, como Usuário, desejo manter inclui (cadastrar e atualizar) o meu cadastro no sistema, para fazer uso de todas as funcionalidades que o EIR oferece, podendo atualizar meus dados pessoais sempre que necessário.  
+
+**Critérios de Aceitação**
+* Não se aplica.  
+
+**Dados para cadastro**  
+_<Inserir informações adicionais para complementar o requisito. Por exemplo, Um cliente deve possuir as seguintes informações: CPF, Nome, Endereço, Telefone e E-mail, sendo que apenas o e NOME são obrigatórios>._  
+
+---
   
-**reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.  
-_Para pesquisar por farmácias não é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema._
+### US#008
+
+**User Story** 
+
+Eu, como Usuário, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso. 
+
+**Critérios de Aceitação**
+* Para pesquisar por medicamentos não é necessário que o Usuário tenha feito seu cadastro no sistema.  
+* A pesquisa vai lista os medicamentos e seus similares, informando também sua disponibilidade (disponível ou em falta).
+* Deve ser disponibilizado nome, endereço e telefone da farmácia.
+
+**Dados para cadastro**   
+_Não se aplica_
+
+---
   
-**reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo solicitar medicamentos, quando estes estiverem em falta nas unidades de saúde para posteriormente ser informado quando a medicação estiver disponível e poder receber minha medicação.  
-_Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema._
+### US#009
+
+**User Story**  
+
+Eu, como Usuário, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.  
+
+**Critérios de Aceitação**
+* Para pesquisar por farmácias não é necessário que o Usuário tenha feito seu cadastro no sistema.
+
+**Dados para cadastro**   
+_Não se aplica_
+
+---
   
-**reqSis<Número do Requisito>**  
-Eu, como Usuário/Cidadão, desejo reservar medicamentos, quando estes estiverem disponíveis nas unidades de saúde para posteriormente poder receber minha medicação.  
-_Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema. Após reservar medicamento o usuário/cidadão tem **XX** disas úteis para buscar sua medicação, após o termino desse período se o usuário não for buscar sua medicação a reserva é cancelada._
+### US#010
+
+**User Story**  
+
+Eu, como Usuário, desejo solicitar medicamentos, quando estes estiverem em falta nas unidades de saúde para posteriormente ser informado quando a medicação estiver disponível e poder receber minha medicação.  
+
+**Critérios de Aceitação**
+* Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema.
+
+**Dados para cadastro**   
+_Não se aplica_
+
+---
+
+### US#011
+
+**User Story**  
+ 
+Eu, como Usuário, desejo reservar medicamentos, que estiverem disponíveis nas unidades de saúde para poder receber minha medicação / retirar a medicação.  
+
+**Critérios de Aceitação**
+* Para solicitar medicamentos é necessário que o Usuário/cidadão tenha feito seu cadastro no sistema.  
+* Após reservar medicamento o usuário/cidadão tem **XX** disas úteis para buscar sua medicação, após o termino desse período se o usuário não for buscar sua medicação a reserva é cancelada.  
+* Só pode retirar o medicamento que estiver reservado.
+
+**Dados para cadastro**   
+_Não se aplica_
+
+---
   
-**reqSis<Número do Requisito>**  
+### US#012
+
+**User Story**  
+ 
 Eu, como Usuário/Cidadão, desejo que o sistema ofereça uma área onde eu possa tirar minhas duvidas sobre como proceder para obter minha medicação.  
+
+**Critérios de Aceitação**
+* Não se aplica.
+
+**Dados para cadastro**   
+_Não se aplica_  
+
+---
   
-**reqSis<Número do Requisito>**   
-  
-Entregar - Vínculo com o cliente (dar baixa no estoque).  
-Lista com as reservas  
-Lista para solicitação  
-Relatórios Gerenciais  
-Relatórios Administrativos  
+### US#013
+
+**User Story**  
+ 
+Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os usuários do sistema.
+
+**Critérios de Aceitação**
+* Não deve ser permitido a entrega de medicamento sem a reserva.
+* Deve-se atualizado em todas as listas.
+
+**Dados para cadastro**   
+_Não se aplica_ 
+
+---
+
+### US#014
+
+**User Story**  
+ 
+Eu, como Administrador e Atendente desejo que o sistema apresente uma Lista com as reservas dos medicamentos.  
+
+**Critérios de Aceitação**
+* Não se aplica.
+
+**Dados para cadastro**   
+_Não se aplica_ 
+
+---
+
+### US#015
+
+**User Story**  
+ 
+Eu, como Administrador desejo que o sistema apresente uma Lista para solicitação de medicamentos solicitadas pelos usuários.
+
+**Critérios de Aceitação**
+* Não se aplica.
+
+**Dados para cadastro**   
+_Não se aplica_ 
+
+---
+
+### US#016
+
+**User Story**  
+ 
+Eu, como Usuário desejo que o sistema apresente um relatórios contendo as informações publicas referente a distribuição dos medicamentos.  
+
+**Critérios de Aceitação**
+* Não deve apresentar informações confidencias nem pessoais.
+* Deve ser uma ferramenta de fiscalização.
+
+**Dados para cadastro**   
+_Não se aplica_ 
+
+---
+
+### US#017
+
+**User Story**  
+ 
+Eu, Administrador desejo que o sistema apresente relatórios Administrativos. 
+
+**Critérios de Aceitação**
+* Não se aplica.
+
+**Dados para cadastro**   
+_Não se aplica_ 
+
+---

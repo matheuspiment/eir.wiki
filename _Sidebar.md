@@ -6,3 +6,5 @@
 * [TAP - Termo de Abertura do Projeto](https://github.com/matheuspiment/eir/wiki/TAR_Termo-de-Abertura)
 
 * [PCP - Plano de Configuração do Projeto](https://github.com/matheuspiment/eir/wiki/PCP_Plano-de-Configuração-do-Projeto)
+
+* [DRQ - Documento de Requisitos](https://github.com/matheuspiment/eir/wiki/DRQ_Documento-de-Requisitos)

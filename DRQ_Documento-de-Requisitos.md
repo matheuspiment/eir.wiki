@@ -53,7 +53,7 @@ Eu, como Administrador, desejo manter (cadastrar, atualizar e remover) as catego
 * Não é permitido ter categorias de medicamentos em branco.  
 
 **Dados para cadastro**   
-_<Conforme leis vigentes>._
+_Conforme leis vigentes._
 
 ---
 

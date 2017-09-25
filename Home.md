@@ -10,14 +10,14 @@ O processo utilizado para desenvolver este projeto pode ser consultado [aqui](ht
 
 | Nome | E-mail | Git |
 |------|--------|-----|
-|Alexandre José Messias de Lara | thealexandrelara@gmail.com | @thealexandrelara |
-| Antonio Arlis Santos da Silva | antonio.silva27@outlook.com | @antlisufg |
-| Beatriz Nogueira Carvalho da Silveira | beatrizncsilveira@gmail.com | @BeatrizN |
-| Keslley Lima da Silva | keslleyls@outlook.com | @keslleylima |
-| Matheus Ribeiro Pimenta Nunes | matheuspiment@hotmail.com | @matheuspiment |
+|Alexandre José Messias de Lara | thealexandrelara@gmail.com | [@thealexandrelara](https://github.com/thealexandrelara) |
+| Antonio Arlis Santos da Silva | antonio.silva27@outlook.com | [@antlisufg](https://github.com/antlisufg) |
+| Beatriz Nogueira Carvalho da Silveira | beatrizncsilveira@gmail.com | [@BeatrizN](https://github.com/BeatrizN) |
+| Keslley Lima da Silva | keslleyls@outlook.com | [@keslleylima](https://github.com/keslleylima) |
+| Matheus Ribeiro Pimenta Nunes | matheuspiment@hotmail.com | [@matheuspiment](https://github.com/matheuspiment) |
 
 ## Patrocinador
 
 | Nome | E-mail | Github |
 |------|--------|--------|
-| Otávio Calaça Xavier | otavio@inf.ufg.br | @otaviocx |
+| Otávio Calaça Xavier | otavio@inf.ufg.br | [@otaviocx](https://github.com/otaviocx) |

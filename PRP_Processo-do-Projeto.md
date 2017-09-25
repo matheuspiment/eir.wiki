@@ -18,6 +18,8 @@ O propósito do processo é estabelecer e manter planos que definem as atividade
 * Sempre que ocorrer ajuste nos documentos citados acima os mesmos deverão ser atualizados.
 * Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informais quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação do Sprint, entre outras).
 * Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas e aprovadas por pelo menos 51% da equipe.
+* A sprint começa com a "Sprint 0" para detalhamento/refinamento das histórias selecionadas para execução da "Sprint 1".
+* A partir da "Sprint 1" a atividade de **Definir Sprint Backlog** será executada de forma parcial e paralela a Sprint em execução para o detalhamento das próximas atividades.
 
 # Ciclo de Vida do Projeto
 A engenharia de software utiliza-se de metodologias, métodos e ferramentas visando agregar valor ao produto desenvolvido e produzir uma solução dos problemas inerentes tanto ao processo de desenvolvimento como ao produto de software. Com isso a engenharia de software não trata apenas de código e sim de todos os artefatos produzidos para gerir e promover uma qualidade aceitável ao produto, a Engenharia de Software passou a adotar metodologias de desenvolvimento para projetos.  

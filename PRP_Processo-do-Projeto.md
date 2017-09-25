@@ -200,7 +200,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 * **Informação:** _Não se aplica_  
 
 **Tarefas:**  
-1. Realizar estimativas para as atividades do sprint backlog  
+1. Realizar estimativas para as atividades do Product Backlog  
 2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
 3. Compreender as Histórias de usuários selecionadas para a sprint  
 4. Atualizar Product Backlog

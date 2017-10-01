@@ -13,10 +13,10 @@
 
 ---
 ## Sprint 0
-* [Planejamento](https://github.com/matheuspiment/eir/wiki/Planejamento-Sprint-0)
-* [Resultado]()
+* [DPS - Documento de Planejamento da Sprint](https://github.com/matheuspiment/eir/wiki/DPS_Documento-de-Planejamento-da-Sprint--0)
+* [DRS - Documento de Resultado da Sprint]()
 
 ## Sprint 1
-* [Planejamento]()
-* [Processo]()
-* [Resultado]()
+* [DPS - Documento de Planejamento da Sprint]()
+* [DPR - Documento de Processo da Sprint]()
+* [DRS - Documento de Resultado da Sprint]()

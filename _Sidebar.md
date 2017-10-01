@@ -12,6 +12,6 @@
 * [DVS - Documento de Visão](https://github.com/matheuspiment/eir/wiki/DVS_Documento-de-Visão)
 
 ---
-# Sprint 0
+## Sprint 0
 * [Planejamento](https://github.com/matheuspiment/eir/wiki/Planejamento-Sprint-0)
 * [Resultado]()

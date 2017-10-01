@@ -1,3 +1,5 @@
+Versão: 1.01
+
 # Planejamento
 
 **Número da Sprint:** 0   

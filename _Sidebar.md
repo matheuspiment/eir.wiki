@@ -10,3 +10,8 @@
 * [DRQ - Documento de Requisitos](https://github.com/matheuspiment/eir/wiki/DRQ_Documento-de-Requisitos)
 
 * [DVS - Documento de Visão](https://github.com/matheuspiment/eir/wiki/DVS_Documento-de-Visão)
+
+---
+# Sprint 0
+* [Planejamento](https://github.com/matheuspiment/eir/wiki/Planejamento-Sprint-0)
+* [Resultado]()

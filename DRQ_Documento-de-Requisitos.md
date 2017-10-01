@@ -6,7 +6,7 @@ Versão: 1.06
 
 ### US#001
 
-**User Story**  
+**Manter unidade de saúde**  
 Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de Unidades de Saúde no sistema.
 
 **Critérios de Aceitação**
@@ -21,7 +21,7 @@ _<Nome, Endereço, Telefone e E-mail>._
 
 ### US#002
 
-**User Story**  
+**Manter funcionário**  
 Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.  
 
 **Critérios de Aceitação**  
@@ -34,7 +34,7 @@ _<Nome, cpf, matricula, Endereço, Telefone, E-mail, função, data de admissão
 
 ### US#003
 
-**User Story** 
+**Pesquisar paciente** 
 
 Eu, como Administrador, desejo pesquisar por pacientes cadastrados no sistema, para confirmar dados e a entrega de medicamentos solicitados/reservados.  
 
@@ -48,7 +48,7 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
 
 ### US#004
 
-**User Story** 
+**Manter categoria de medicamentos** 
  
 Eu, como Administrador, desejo manter (cadastrar, atualizar e remover) as categorias de medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde. 
 
@@ -63,7 +63,7 @@ _Conforme leis vigentes._
 
 ### US#005
 
-**User Story** 
+**Manter medicamentos** 
  
 Eu, como Atendente, desejo manter (cadastrar, atualizar e remover) os medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde e manter a quantidade de cada medicamento sempre atualizada com sua disponibilidade.  
 
@@ -78,7 +78,7 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
 
 ### US#006
 
-**User Story** 
+**Consultar estoque** 
  
 Eu, como Atendente, desejo consultar o inventário de estoque da minha farmácia (Unidade de saúde que sou responsável) no sistema, para estar ciente da quantidade de medicamentos que tenho disponível.  
 
@@ -92,7 +92,7 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
 
 ### US#007
 
-**User Story** 
+**Manter usuário** 
 
 Eu, como Usuário, desejo manter inclui (cadastrar e atualizar) o meu cadastro no sistema, para fazer uso de todas as funcionalidades que o EIR oferece, podendo atualizar meus dados pessoais sempre que necessário.  
 
@@ -106,7 +106,7 @@ _<Inserir informações adicionais para complementar o requisito. Por exemplo, U
   
 ### US#008
 
-**User Story** 
+**Pesquisar medicamentos** 
 
 Eu, como Usuário, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso. 
 
@@ -122,7 +122,7 @@ _Não se aplica_
   
 ### US#009
 
-**User Story**  
+**Pesquisar unidade de saúde**  
 
 Eu, como Usuário, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.  
 
@@ -136,7 +136,7 @@ _Não se aplica_
   
 ### US#010
 
-**User Story**  
+**Solicitar medicamentos**  
 
 Eu, como Usuário, desejo solicitar medicamentos, quando estes estiverem em falta nas unidades de saúde para posteriormente ser informado quando a medicação estiver disponível e poder receber minha medicação.  
 
@@ -150,7 +150,7 @@ _Não se aplica_
 
 ### US#011
 
-**User Story**  
+**Reservar medicamentos**  
  
 Eu, como Usuário, desejo reservar medicamentos, que estiverem disponíveis nas unidades de saúde para poder receber minha medicação / retirar a medicação.  
 
@@ -166,7 +166,7 @@ _Não se aplica_
   
 ### US#012
 
-**User Story**  
+**Ajudar/Perguntas e respostas**  
  
 Eu, como Usuário/Cidadão, desejo que o sistema ofereça uma área onde eu possa tirar minhas duvidas sobre como proceder para obter minha medicação.  
 
@@ -180,7 +180,7 @@ _Não se aplica_
   
 ### US#013
 
-**User Story**  
+**Entregar medicamentos**  
  
 Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os usuários do sistema.
 
@@ -195,7 +195,7 @@ _Não se aplica_
 
 ### US#014
 
-**User Story**  
+**Listar reservas**  
  
 Eu, como Administrador e Atendente desejo que o sistema apresente uma Lista com as reservas dos medicamentos.  
 
@@ -209,7 +209,7 @@ _Não se aplica_
 
 ### US#015
 
-**User Story**  
+**Listar solicitações**  
  
 Eu, como Administrador desejo que o sistema apresente uma Lista para solicitação de medicamentos solicitadas pelos usuários.
 
@@ -223,7 +223,7 @@ _Não se aplica_
 
 ### US#016
 
-**User Story**  
+**Relatório para usuário**  
  
 Eu, como Usuário desejo que o sistema apresente um relatórios contendo as informações publicas referente a distribuição dos medicamentos.  
 
@@ -238,7 +238,7 @@ _Não se aplica_
 
 ### US#017
 
-**User Story**  
+**Relatório gerencial/administrativo**  
  
 Eu, como Administrador desejo que o sistema apresente relatórios Administrativos. 
 

@@ -66,8 +66,8 @@ Eu, como Atendente, desejo manter (cadastrar, atualizar e remover) os medicament
 
 |Presente|Membro|
 |--------|------|
-|https://github.com/matheuspiment/eir/blob/master/docs/presente.png|Alexandre José Messias de Lara|
-|https://github.com/matheuspiment/eir/blob/master/docs/presente.png|Antonio Arlis Santos da Silva|
-|https://github.com/matheuspiment/eir/blob/master/docs/presente.png|Beatriz Nogueira Carvalho da Silveira|
-|https://github.com/matheuspiment/eir/blob/master/docs/presente.png|Keslley Lima da Silva|
-|https://github.com/matheuspiment/eir/blob/master/docs/presente.png|Matheus Ribeiro Pimenta Nunes|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Alexandre José Messias de Lara|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Antonio Arlis Santos da Silva|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Beatriz Nogueira Carvalho da Silveira|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Keslley Lima da Silva|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Matheus Ribeiro Pimenta Nunes|

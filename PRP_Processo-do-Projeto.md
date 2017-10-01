@@ -1,4 +1,4 @@
-Versão: 2.00
+Versão: 3.00
 
 # Propósito
 
@@ -19,7 +19,6 @@ O propósito do processo é estabelecer e manter planos que definem as atividade
 * Atividades que são realizadas de forma informal não serão documentadas (são consideradas atividades informais quando houver esta orientação no processo ou quando o processo informa que a mesma deve ser realizada, porém não orienta a documentação da mesma. Exemplo: Reunião de Validação do Sprint, entre outras).
 * Tarefas que não estiverem descritas no processo podem ser executadas desde que sejam documentadas e aprovadas por pelo menos 51% da equipe.
 * A sprint começa com a "Sprint 0" para detalhamento/refinamento das histórias selecionadas para execução da "Sprint 1".
-* A partir da "Sprint 1" a atividade de **Definir Sprint Backlog** será executada de forma parcial e paralela a Sprint em execução para o detalhamento das próximas atividades.
 
 # Ciclo de Vida do Projeto
 A engenharia de software utiliza-se de metodologias, métodos e ferramentas visando agregar valor ao produto desenvolvido e produzir uma solução dos problemas inerentes tanto ao processo de desenvolvimento como ao produto de software. Com isso a engenharia de software não trata apenas de código e sim de todos os artefatos produzidos para gerir e promover uma qualidade aceitável ao produto, a Engenharia de Software passou a adotar metodologias de desenvolvimento para projetos.  
@@ -108,7 +107,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 # Macro Fluxo
 
-![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Processo%20Eir.png)
+![Imagens](https://github.com/matheuspiment/eir/blob/master/docs/Processo%20Eir%20Versão%202.0.png)
 
 # Atividades
 
@@ -203,7 +202,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 
 **Tarefas:**  
 1. Realizar estimativas para as atividades do Product Backlog  
-2. Definir backlog para a sprint que será executada (dá prioridades as tarefas do backlog)  
+2. Definir backlog para a sprint seguinte (dá prioridades as tarefas do backlog)  
 3. Compreender as Histórias de usuários selecionadas para a sprint  
 4. Atualizar Product Backlog
 
@@ -211,7 +210,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Entradas:** _Product Backlog_  
 **Critério de saída:** _Sprint Backlog definido e Sprint Backlog atualizado_  
 **Produtos:**  
-1. KanBan atualizado
+1. DPS - Documento de Planejamento da Sprint da Sprint (seguinte).
 
 **Ferramentas:**
 1. Pacote Office  
@@ -240,7 +239,8 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Entradas:** _Quadro KanBan_  
 **Critério de saída:** _Término do período da sprint_  
 **Produtos:**  
-1. Tarefas do sprint backlog desenvolvidas  
+1. Tarefas do sprint backlog desenvolvidas 
+2. DRS - Documento de Resultado da Sprint (Não finalizado). 
 
 **Ferramentas:**
 1. Pacote Office  
@@ -270,7 +270,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Entradas:** _Artefatos gerados na execução da sprint_  
 **Critério de saída:** _Não se aplica_  
 **Produtos:**  
-1. Documento de Resultado da Sprint  
+1. DRS - Documento de Resultado da Sprint (finalizado)  
 
 **Ferramentas:**
 1. Pacote Office  
@@ -310,3 +310,32 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 6. Bizagi  
 7. Astah 
 8. IDE's
+
+---
+
+**Atividade:** _Planejar Backlog da Sprint_  
+**Responsabilidades**
+* **Realização:** _Scrum Master_
+* **Colaboração:** _Equipe do Projeto e Patrocinador_
+* **Informação:** _Não se aplica_  
+
+**Tarefas:**  
+1. Refinar as atividades selecionadas do backlog  
+2. Documentar as atividades  
+3. Compreender as Histórias de usuários selecionadas para a sprint  
+4. Gerar kanban
+
+**Pré-Condição:** _Não se aplica_  
+**Entradas:** _Product Backlog_  
+**Critério de saída:** _Sprint Backlog definido e Sprint Backlog atualizado_  
+**Produtos:**  
+1. DPR - Documento de Processo da Sprint
+2. Kanban
+
+**Ferramentas:**
+1. Pacote Office  
+2. Google docs  
+3. Draw.io  
+4. GitHub  
+5. Wiki  
+6. Bizagi  

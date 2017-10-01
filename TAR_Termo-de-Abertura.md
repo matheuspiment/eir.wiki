@@ -1,4 +1,4 @@
-Versão: 1.05
+Versão: 1.06
 
 ## 1. Introdução
 
@@ -22,7 +22,9 @@ Outro risco é o fato das tecnologias que serão utilizadas no desenvolvimento d
 
 ## 5. Resumo do Cronograma
 
-O projeto coincide com o da disciplina Métodos e Ferramentas de Engenharia de Software. Dessa maneira tem seu início no dia 21 de Agosto e fim no dia 11 de Dezembro.  
+O projeto coincide com o da disciplina Métodos e Ferramentas de Engenharia de Software. Dessa maneira tem seu início no dia 21 de Agosto e fim no dia 27 de Novembro.
+
+Para visualizar o cronograma detalhado [clique aqui](https://drive.google.com/file/d/0B7EB0Q4g-MISRzZpZTV4MFpJc2s/view?usp=sharing).  
 
 ## 6. Resumo do Orçamento
 

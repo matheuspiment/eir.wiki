@@ -7,6 +7,7 @@ Versão: 1.06
 ### US#001
 
 **Manter unidade de saúde**  
+
 Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de Unidades de Saúde no sistema.
 
 **Critérios de Aceitação**
@@ -22,6 +23,7 @@ _<Nome, Endereço, Telefone e E-mail>._
 ### US#002
 
 **Manter funcionário**  
+
 Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.  
 
 **Critérios de Aceitação**  

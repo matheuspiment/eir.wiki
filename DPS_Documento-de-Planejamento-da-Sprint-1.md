@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Planejamento
 
@@ -77,7 +77,7 @@ Eu, como Usuário, desejo reservar medicamentos, que estiverem disponíveis nas 
 
 ### Responsáveis
 * Beatriz Nogueira Carvalho da Silveira
-* Antonio Arlis Santos da Silva
+* Keslley Lima da Silva
 
 ## Refinar User Story **Entregar medicamentos** (3 pts)
 
@@ -86,7 +86,7 @@ Eu, como Usuário, desejo reservar medicamentos, que estiverem disponíveis nas 
 Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os usuários do sistema.
 
 ### Responsáveis
-* Keslley Lima da Silva
+* Alexandre José Messias de Lara
 * Beatriz Nogueira Carvalho da Silveira
 
 # Presença nas reuniões de Planejamento

@@ -329,7 +329,7 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 **Entradas:** _Product Backlog_  
 **Critério de saída:** _Sprint Backlog definido e Sprint Backlog atualizado_  
 **Produtos:**  
-1. DPR - Documento de Processo da Sprint
+1. BKS - Backlog da Sprint
 2. Kanban
 
 **Ferramentas:**

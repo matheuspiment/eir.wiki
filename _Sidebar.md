@@ -20,6 +20,6 @@
 ## Sprint 1
 * [DPS - Documento de Planejamento da Sprint]()
 
-* [DPR - Documento de Processo da Sprint](https://github.com/matheuspiment/eir/wiki/DPR_Documento-de-Processo-da-Sprint-1)
+* [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-1)
 
 * [DRS - Documento de Resultado da Sprint]()

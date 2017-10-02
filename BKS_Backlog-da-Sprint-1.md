@@ -13,10 +13,17 @@ Versão: 1.02
 **Papel responsável:** _Administrador_  
  
 **Descrição:** _O administrador realizar o cadastro das unidades no sistema, com os dados abaixo:_
->* Nome da Unidade;
->* Endereço da Unidade;
->* Telefone da Unidade;
->* Horário de funcionamento da Unidade.   
+>* Nome da Unidade (100 caracteres);
+>* Identificador da Unidade (20 caracteres);
+>* Endereço da Unidade 
+>>* Logradouro (50 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (15 caracteres);
+>>* Cidade (20 caracteres);
+>>* Estado (20 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone da Unidade (15 caracteres);
+>* Horário de funcionamento da Unidade (10 caracteres).   
 
 **Critérios de Aceitação:**
 
@@ -32,10 +39,17 @@ Versão: 1.02
 **Papel responsável:** _Administrador_  
  
 **Descrição:** _O administrador pode realizar a edição dos dados listados abaixo nas unidades existentes no sistema._
->* Nome da Unidade;
->* Endereço da Unidade;
->* Telefone da Unidade;
->* Horário de funcionamento da Unidade.   
+>* Nome da Unidade (100 caracteres);
+>* Identificador da Unidade (20 caracteres);
+>* Endereço da Unidade:
+>>* Logradouro (50 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (15 caracteres);
+>>* Cidade (20 caracteres);
+>>* Estado (20 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone da Unidade (15 caracteres);
+>* Horário de funcionamento da Unidade (10 caracteres).    
 
 **Critérios de Aceitação:**
 
@@ -70,15 +84,21 @@ Versão: 1.02
 **Papel responsável:** _Administrador_  
  
 **Descrição:** _O administrador realizar o cadastro de Atendentes no sistema, com os dados abaixo:_
->* Nome;
->* cpf;
->* matricula;
->* Endereço;
->* Telefone
->* E-mail;
->* função;
->* data de admissão;
->* Informações adicionais.  
+>* Nome (100 caracteres);
+>* cpf (15 caracteres);
+>* matricula (15 caracteres);
+>* Endereço:
+>>* Logradouro (50 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (15 caracteres);
+>>* Cidade (20 caracteres);
+>>* Estado (20 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone (12 caracteres);
+>* E-mail (50 caracteres);
+>* função (40 caracteres);
+>* data de admissão (10 caracteres);
+>* Informações adicionais (200 caracteres).  
 
 **Critérios de Aceitação:**
 
@@ -93,13 +113,20 @@ Versão: 1.02
 **Papel responsável:** _Administrador_  
  
 **Descrição:** _O administrador pode realizar a edição dos dados listados abaixo dos funcionários existentes no sistema._
->* Nome;
->* Endereço;
->* Telefone
->* E-mail;
->* função;
->* Informações adicionais.   
-
+  
+>* Nome (100 caracteres);
+>* Endereço:
+>>* Logradouro (50 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (15 caracteres);
+>>* Cidade (20 caracteres);
+>>* Estado (20 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone (12 caracteres);
+>* E-mail (50 caracteres);
+>* função (40 caracteres);
+>* Informações adicionais (200 caracteres).
+  
 **Critérios de Aceitação:**
 
 * Só o administrador pode atualizar dados de Atendentes no sistema.
@@ -131,12 +158,13 @@ Versão: 1.02
 **Papel responsável:** _Atendente_  
  
 **Descrição:** _O Atendente realizar o cadastro de medicamentos no sistema, com os dados abaixo:_
->* Nome do medicamento;
->* Composição - Ingredientes e suas dosagens;
->* Informações ao paciente;
->* Informações técnicas - Dados farmacológicos gerais sobre o medicamento;
->* Quantidade;
->* Informações adicionais.  
+>* Nome do medicamento (100 caracteres);
+>* Composição (300 caracteres);
+>* Dosagens (200 caracteres);
+>* Informações ao paciente (200 caracteres);
+>* Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+>* Quantidade (20 caracteres);
+>* Informações adicionais (200 caracteres).  
 
 **Critérios de Aceitação:**
 
@@ -152,10 +180,10 @@ Versão: 1.02
 **Papel responsável:** _Atendente_  
  
 **Descrição:** _O Atendente pode realizar a edição dos dados listados abaixo dos medicamento existentes no sistema._
->* Informações ao paciente;
->* Informações técnicas - Dados farmacológicos gerais sobre o medicamento;
->* Quantidade;
->* Informações adicionais.    
+>* Informações ao paciente (200 caracteres);
+>* Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+>* Quantidade (20 caracteres);
+>* Informações adicionais (200 caracteres).    
 
 **Critérios de Aceitação:**
 

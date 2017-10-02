@@ -1,4 +1,4 @@
-Versão: 1.07
+Versão: 1.08
 
 ## 1. Introdução
 
@@ -67,5 +67,5 @@ O número de versão dos artefatos muda de acordo com as regras descritas a segu
 | DVS | Documento de Visão |
 | ECT | Especificação dos Casos de Testes |
 | DPS | Documento de Planejamento da Sprint |
-| DPR | Documento de Processo da Sprint |
+| BKS | Backlog da Sprint |
 | DRS | Documento de Resultado da Sprint |

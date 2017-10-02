@@ -1,4 +1,4 @@
-Versão: 1.01
+Versão: 1.02
 
 # Processo - Sprint 01
 
@@ -59,17 +59,17 @@ Versão: 1.01
 
 ---
 
-## US#002 - User Story Manter Funcionário
+## US#002 - User Story Manter Atendente
 
->Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de funcionários Unidades de Saúde no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.
+>Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o cadastro de Atendentes Unidades de Saúde no sistema, para que o quadro de funcionários da unidade estejam sempre atualizados no sistema.
 
 ### Detalhamento técnico
 
-**US#002.0001 - Cadastrar Funcionário**
+**US#002.0001 - Cadastrar Atendente**
 
 **Papel responsável:** _Administrador_  
  
-**Descrição:** _O administrador realizar o cadastro de funcionários no sistema, com os dados abaixo:_
+**Descrição:** _O administrador realizar o cadastro de Atendentes no sistema, com os dados abaixo:_
 >* Nome;
 >* cpf;
 >* matricula;
@@ -82,13 +82,13 @@ Versão: 1.01
 
 **Critérios de Aceitação:**
 
-* Só o administrador pode cadastrar funcionários no sistema.
-* Não pode cadastrar um funcionário já existente.
+* Só o administrador pode cadastrar Atendentes no sistema.
+* Não pode cadastrar um Atendente já existente.
 * Não pode haver campos em brancos no cadastro.
 
 ---    
 
-**US#002.0002 - Atualizar dados de funcionários**
+**US#002.0002 - Atualizar dados de Atendentes**
 
 **Papel responsável:** _Administrador_  
  
@@ -102,21 +102,21 @@ Versão: 1.01
 
 **Critérios de Aceitação:**
 
-* Só o administrador pode atualizar dados de funcionários no sistema.
-* Não pode haver campos em brancos em no cadastro de um funcionário.
+* Só o administrador pode atualizar dados de Atendentes no sistema.
+* Não pode haver campos em brancos no cadastro de um Atendente.
 
 ---
 
-**US#002.0003 - Remover funcionário da base de dados**
+**US#002.0003 - Remover Atendente da base de dados**
 
 **Papel responsável:** _Administrador_  
  
-**Descrição:** _O administrador pode realizar a remoção de um funcionário sempre que se deseja._
+**Descrição:** _O administrador pode realizar a remoção de um Atendente sempre que se deseja._
 
 **Critérios de Aceitação:**
 
-* Só o administrador pode remover um funcionário no sistema.
-* Os funcionários removidos da base de dados do sistema devem perde acesso ao mesmo imediatamente.
+* Só o administrador pode remover um Atendente no sistema.
+* Os Atendentes removidos da base de dados do sistema devem perde acesso ao mesmo imediatamente.
 
 ---
 
@@ -164,7 +164,7 @@ Versão: 1.01
 
 ---
 
-**US#005.0003 - Remover funcionário da base de dados**
+**US#005.0003 - Remover Medicamentos da base de dados**
 
 **Papel responsável:** _Atendente_  
  
@@ -172,5 +172,5 @@ Versão: 1.01
 
 **Critérios de Aceitação:**
 
-* Só o atendente pode remover um medicamento no sistema.
+* Só o Atendente pode remover um medicamento no sistema.
 * Os medicamentos removidos da base de dados do sistema devem devem ser atualizados de forma imediata para os usuários.

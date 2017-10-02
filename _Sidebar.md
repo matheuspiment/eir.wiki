@@ -18,7 +18,7 @@
 * [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-0)
 
 ## Sprint 1
-* [DPS - Documento de Planejamento da Sprint]()
+* [DPS - Documento de Planejamento da Sprint](https://github.com/matheuspiment/eir/wiki/DPS_Documento-de-Planejamento-da-Sprint-1)
 
 * [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-1)
 

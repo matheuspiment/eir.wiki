@@ -64,6 +64,14 @@ Eu, como Atendente, desejo manter (cadastrar, atualizar e remover) os medicament
 * Antonio Arlis Santos da Silva
 * Beatriz Nogueira Carvalho da Silveira
 
+## Informações adicionais:
+
+### Oportunidade de melhoria no processo.
+
+* O processo de construção pode sofrer alteração durante a execução do projeto. Caso seja identificado oportunidades de melhorias, as alterações devem ser documentadas (deverá apresentar justificativa) e aprovadas por pelo menos 75% da equipe. (Politica do processo).
+
+>Conforme descrito na politica do processo foi identificado uma oportunidade de melhoria no mesmo, foi discutido na reunião de planejamento que estava presente todos os integrantes da equipe e por unanimidade de 100% dos votos foi aprovada a alteração no processo a mesma foi aplicada e gerada a versão: 3.00 do processo.
+
 # Presença nas reuniões de Planejamento
 
 |Presente|Membro|

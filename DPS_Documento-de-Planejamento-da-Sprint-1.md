@@ -96,5 +96,5 @@ Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os u
 |![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Alexandre José Messias de Lara|
 |![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Antonio Arlis Santos da Silva|
 |![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Beatriz Nogueira Carvalho da Silveira|
-| |Keslley Lima da Silva|
+|![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png) |Keslley Lima da Silva|
 |![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/presente.png)|Matheus Ribeiro Pimenta Nunes|

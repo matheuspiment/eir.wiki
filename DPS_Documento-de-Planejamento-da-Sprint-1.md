@@ -49,7 +49,7 @@ Eu, como Administrador desejo manter incluir (cadastrar, atualizar e remover) o 
 * Alexandre José Messias de Lara
 * Keslley Lima da Silva
 
-## Desenvolver User Story **Manter medicamentos** (48 pts)
+## Desenvolver User Story **Manter medicamentos** (40 pts)
 
 ### História técnica
 

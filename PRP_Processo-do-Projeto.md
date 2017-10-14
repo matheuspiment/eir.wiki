@@ -23,7 +23,15 @@ O propósito do processo é estabelecer e manter planos que definem as atividade
 # Ciclo de Vida do Projeto
 A engenharia de software utiliza-se de metodologias, métodos e ferramentas visando agregar valor ao produto desenvolvido e produzir uma solução dos problemas inerentes tanto ao processo de desenvolvimento como ao produto de software. Com isso a engenharia de software não trata apenas de código e sim de todos os artefatos produzidos para gerir e promover uma qualidade aceitável ao produto, a Engenharia de Software passou a adotar metodologias de desenvolvimento para projetos.  
 
-Hoje em dia uma das metodologias mais utilizadas e a metodologia ágil.  
+Hoje em dia as duas metodologias mais utilizadas são as tradicionais e as metodologias ágeis, cada uma com seus prós e contras,e em um projeto de software, a escolha da metodologia leva em conta vários fatores importantes como o tamanho do projeto e da equipe.
+
+## Tradicionais
+
+### Cascata
+
+Uma das primeiras metodologias criadas para minimizar os problemas de desenvolvimento de software foi a metodologia Cascata. Ela representava um grande avanço no desenvolvimento de software. Principalmente se levar em conta que antes do surgimento das primeiras metodologias existia o que ficou vulgarmente conhecido como “codifica arrebenta”. Onde o mal ou nenhum levantamento de requisitos levava a sucessivas correções, debugs e muitas vezes ao fracasso do projeto.
+
+Neste projeto será abordado a metodologia **cascata** nas fases iniciais do projeto, apartir da fase de desenvolvimento aborda-se o conceito de ágil.
 
 ## Ágil  
 

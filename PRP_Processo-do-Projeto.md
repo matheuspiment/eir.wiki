@@ -87,24 +87,12 @@ Para cada métrica será dada uma descrição do que é a métrica, seus respect
 | **Fórmula** | O resultado será gerado automaticamente através de automação. |
 | **Escala da Medição** | Racional |
 | **Coleta** | Scrum Master |
-| **Ferramenta:**| Sonar |
+| **Ferramenta:**| PHPUnit |
 | **Procedimentos** |Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas em uma tabela para acompanhar o software.|
 | **Análise** |“Dentro do esperado” dado por CoberturaTeste > 50%; “Fora do planejado” dado por CoberturaTeste < 50%|
 | **Providências** | Caso a métrica esteja abaixo do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência deve interferir, participando do desenvolvimento de testes. |
 
----
 
-| Métrica | Duplicações de Código |
-|---------|--------------------|
-| **Objetivo da Medição** | Garantir o reaproveitamento de código, reduzindo duplicação de código idêntico ou semelhante. |
-| **Descrição** | A análise estática também pode identificar código idêntico e semelhante. |
-| **Fórmula** | Quantidade de sintaxes idênticas ou semelhantes presentes no código. |
-| **Escala da Medição** | Racional |
-| **Coleta** | Srum Master |
-| **Ferramentas** | Rubycritic ou sonar |
-| **Procedimentos** | Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas em uma tabela para acompanhar o software. |
-| **Análise** | Os resultados devem apresentar índices abaixo de 30, o que indica um código com pouca duplicação de código e potencialmente manutenível. |
-| **Providências** | Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código. |
 
 # Comunicações
 

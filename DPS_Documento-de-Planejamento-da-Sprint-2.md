@@ -2,20 +2,22 @@ Versão: 1.00
 
 # Planejamento
 
-**Número da Sprint:** 2
-**Data de Início:** 16/10/2017
-**Data de Término:** 30/10/2017
-**Duração:** Duas semanas
-**Pontos Planejados:**  69
-**Pontos Adicionados (Dívida):** 31
+**Número da Sprint:** 2  
+**Data de Início:** 16/10/2017  
+**Data de Término:** 30/10/2017  
+**Duração:** Duas semanas  
+**Pontos Planejados:**  69  
+**Pontos Adicionados (Dívida):** 31  
 
 # Papéis
 
-**Product Owner:**
-* Matheus Ribeiro Pimenta Nunes
-**Scrum Master:**
-* Alexandre José Messias de Lara
-**Time:**
+**Product Owner:**  
+* Matheus Ribeiro Pimenta Nunes  
+
+**Scrum Master:**  
+* Alexandre José Messias de Lara  
+
+**Time:**  
 * Antonio Arlis Santos da Silva
 * Beatriz Nogueira Carvalho da Silveira
 * Keslley Lima da Silva

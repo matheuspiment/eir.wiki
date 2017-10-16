@@ -2,6 +2,62 @@ Versão: 1.00
 
 # Backlog - Sprint 02
 
+## US#005 - User Story Manter medicamentos
+
+>Eu, como Atendente, desejo manter (cadastrar, atualizar e remover) os medicamentos na minha farmácia (Unidade de saúde que sou responsável) no sistema, para que eu possa organizar melhor o estoque da unidade de saúde e manter a quantidade de cada medicamento sempre atualizada com sua disponibilidade.
+
+### Detalhamento técnico
+
+**US#005.0001 - Cadastrar Medicamento**
+
+**Papel responsável:** Atendente
+
+**Descrição:** O Atendente realizar o cadastro de medicamentos no sistema, com os dados abaixo:
+
+        Nome do medicamento (100 caracteres);
+        Composição (300 caracteres);
+        Dosagens (200 caracteres);
+        Informações ao paciente (200 caracteres);
+        Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+        Quantidade (20 caracteres);
+        Informações adicionais (200 caracteres).
+
+**Critérios de Aceitação:**
+
+    Só o Adente pode cadastrar medicamentos no sistema.
+    Não pode cadastrar um medicamento já existente.
+    Não pode haver campos em brancos no cadastro.
+    Os medicamentos devem ser cadastrado e apresentado na lista de disponíveis, ou retirados da lista caso seja removido.
+
+### US#005.0002 - Atualizar Medicamentos
+
+**Papel responsável: Atendente**
+
+**Descrição:** O Atendente pode realizar a edição dos dados listados abaixo dos medicamento existentes no sistema.
+
+        Informações ao paciente (200 caracteres);
+        Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+        Quantidade (20 caracteres);
+        Informações adicionais (200 caracteres).
+
+**Critérios de Aceitação:**
+
+    Só o Adente pode cadastrar medicamentos no sistema.
+    Não pode haver campos em brancos no cadastro.
+
+### US#005.0003 - Remover Medicamentos da base de dados
+
+**Papel responsável:** Atendente
+
+**Descrição:** O atendente pode realizar a remoção de um medicamento sempre que se deseja.
+
+**Critérios de Aceitação:**
+
+    Só o Atendente pode remover um medicamento no sistema.
+    Os medicamentos removidos da base de dados do sistema devem devem ser atualizados de forma imediata para os usuários.
+
+---
+
 ## US#007 - User Story Manter usuário
 
 >Eu, como Usuário, desejo manter inclui (cadastrar e atualizar) o meu cadastro no sistema, para fazer uso de todas as funcionalidades que o EIR oferece, podendo atualizar meus dados pessoais sempre que necessário.

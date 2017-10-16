@@ -6,7 +6,7 @@ Versão: 1.00
 
 A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refinamento das users stories que serão rodadas no sprint seguinte e o desenvolvimentos das funcionalidades manter unidade de saúde, manter funcionários e manter medicamentos. Houve desvio de produtividade do time durante a execução da sprint, porém o mesmo era um risco previsto visto que a sprint iria funcionar como um experimento pois nem todos os integrantes dominavam a tecnologia utilizada nesse Projeto. Foi aplicado treinamento através de vídeos aula disponíveis no youtube.
 
-## Gráfico do BurnDown
+## Histórias Planejadas
 
 | Histórias Planejadas | Status |
 |----------------------|--------|
@@ -16,6 +16,8 @@ A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refi
 |User Story Manter usuário | concluído |
 |User Story Reservar medicamentos | concluído |
 |User Story Entregar medicamentos | concluído |
+
+## Gráfico do BurnDown
 
 >![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-1.png)
 

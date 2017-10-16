@@ -45,7 +45,7 @@ Descrição: O usuário realizar o seu próprio cadastro no sistema, com os dado
 Descrição: O usuário pode realizar a edição dos dados listados abaixo.
 
         Nome (100 caracteres);
-        Senha (8 caracteres)
+        Senha (8 caracteres);
         Endereço:
 
             Logradouro (50 caracteres);
@@ -91,6 +91,32 @@ Descrição: O usuário realizará a reserva de seus medicamentos no sistema, pa
     Antes de confirmar a reserva o sistema solicita que os usuário confirme seus dados cadastrais.
     O único campos de preenchimento opcional é o "Informações adicionais", os demais são de preenchimento obrigatório.
     O sistema só permite que o usuário faça a reserva dento do limite de medicamentos destinados para cada usuário.
+    O sistema registra a data que o usuário fez a reserva do medicamento.
     Haverá um tempo limite para a retirada dos medicamentos reservados (este tempo é estabelecido pelo Administrador do sistema, ex: 5 dias úteis), caso o usuário não retire o medicamento dentro desse prazo, a reserva é cancelada.
 
 
+## US#013 - User Story Entregar medicamentos 
+
+>Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os usuários do sistema.  
+
+### Detalhamento técnico
+
+**US#013.0001 - Entregar medicamento**
+
+**Papel responsável:** Atendente
+
+Descrição: Ao entregar o medicamento reservado para o usuário, o Atendente informa os dados abaixo para o sistema:
+
+        Nome do Usuário (100 caracteres);
+        Nome do medicamento (100 caracteres);
+        Quantidade (ml, gm) (8 caracteres);
+        Unidades (quantidade de caixas) (10 caracteres);
+        Data da entrega do medicamento (10 caracteres);
+        Informações adicionais (200 caracteres).
+
+**Critérios de Aceitação:**
+
+    Ao confirmar a Entrega, o sistema retira esse "pedido/solicitação" da Lista de Reservas.
+    Ao confirmar a Entrega, o sistema dá baixa desse medicamento no estoque.
+    Apenas um Atendente cadastrado e autorizado poderá confirmar a Entrega de um medicamento no sistema.
+    O único campos de preenchimento opcional é o "Informações adicionais", os demais são de preenchimento obrigatório.

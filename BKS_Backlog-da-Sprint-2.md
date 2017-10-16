@@ -66,3 +66,31 @@ Descrição: O usuário pode realizar a edição dos dados listados abaixo.
     Não pode haver campos em brancos.
 
 
+## US#011 - User Story Reservar medicamentos
+
+>Eu, como Usuário, desejo reservar medicamentos, que estiverem disponíveis nas unidades de saúde para poder receber minha medicação / retirar a medicação.  
+  
+### Detalhamento técnico
+
+**US#011.0001 - Reservar medicamentos**
+
+**Papel responsável:** Usuário
+
+Descrição: O usuário realizará a reserva de seus medicamentos no sistema, para isso deverá informar os seguintes dados:
+
+        Nome da Unidade (Farmácia) (100 caracteres);
+        Nome do medicamento (100 caracteres);
+        Quantidade (ml, gm) (8 caracteres);
+        Unidades (quantidade de caixas) (10 caracteres);
+        Informações adicionais (200 caracteres).
+
+**Critérios de Aceitação:**
+
+    O próprio usuário poderá reservar medicamentos no sistema.
+    Para reservar os medicamentos é necessários que o usuário esteja cadastrado no sistema.
+    Antes de confirmar a reserva o sistema solicita que os usuário confirme seus dados cadastrais.
+    O único campos de preenchimento opcional é o "Informações adicionais", os demais são de preenchimento obrigatório.
+    O sistema só permite que o usuário faça a reserva dento do limite de medicamentos destinados para cada usuário.
+    Haverá um tempo limite para a retirada dos medicamentos reservados (este tempo é estabelecido pelo Administrador do sistema, ex: 5 dias úteis), caso o usuário não retire o medicamento dentro desse prazo, a reserva é cancelada.
+
+

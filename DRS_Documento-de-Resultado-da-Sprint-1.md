@@ -8,6 +8,15 @@ A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refi
 
 ## Gráfico do BurnDown
 
+| Histórias Planejadas | Status |
+|----------------------|--------|
+|User Story Manter unidade de saúde | concluído |
+|User Story Manter funcionário | concluído |
+|User Story Manter medicamentos | transferido para a próxima Sprint |
+|User Story Manter usuário | concluído |
+|User Story Reservar medicamentos | concluído |
+|User Story Entregar medicamentos | concluído |
+
 >![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-1.png)
 
 ## Retrospectiva (sprint review)

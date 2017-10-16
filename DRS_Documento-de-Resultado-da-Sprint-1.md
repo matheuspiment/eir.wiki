@@ -8,7 +8,7 @@ A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refi
 
 ## Gráfico do BurnDown
 
->![Imagem]()
+>![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-1.png)
 
 ## Retrospectiva (sprint review)
 

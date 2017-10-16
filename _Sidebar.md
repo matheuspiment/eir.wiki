@@ -22,11 +22,11 @@
 
 * [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-1)
 
-* [DRS - Documento de Resultado da Sprint]()
+* [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-1)
 
 ## Sprint 2
-* [DPS - Documento de Planejamento da Sprint]()
+* [DPS - Documento de Planejamento da Sprint](https://github.com/matheuspiment/eir/wiki/DPS_Documento-de-Planejamento-da-Sprint-2)
 
 * [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-2)
 
-* [DRS - Documento de Resultado da Sprint]()
+* [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-2)

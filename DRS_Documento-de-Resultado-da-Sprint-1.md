@@ -1,5 +1,24 @@
 Versão: 1.00
 
-# Resultados da sprint
+# Resultados da sprint 1
 
 ## Análise do scrum master
+
+A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refinamento das users stories que serão rodadas no sprint seguinte e o desenvolvimentos das funcionalidades manter unidade de saúde, manter funcionários e manter medicamentos. Houve desvio de produtividade do time durante a execução da sprint, porém o mesmo era um risco previsto visto que a sprint iria funcionar como um experimento pois nem todos os integrantes dominavam a tecnologia utilizada nesse Projeto. Foi aplicado treinamento através de vídeos aula disponíveis no youtube.
+
+## Gráfico do BurnDown
+
+>![Imagem]()
+
+## Retrospectiva (sprint review)
+
+### Pontos positivos
+* Compartilhamento de conhecimento.
+* Capacitação dos membros.
+* Comprometimento com as atividades.
+
+###  Pontos negativos
+* Houve poucas reuniões.
+* Falta de conhecimento das ferramentas por alguns membros.
+* Outras matérias causando sobrepeso nos membros da equipe.
+* Começo tardio no detalhamento de algumas hitórias.

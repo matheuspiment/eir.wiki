@@ -2,13 +2,13 @@ Versão: 1.00
 
 # Backlog - Sprint 03
 
-## US#00 - User Story Pesquisar Medicamentos
+## US#008 - User Story Pesquisar Medicamentos
 
 >Eu, como Usuário, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso.
 
 ### Detalhamento técnico
 
-**US#000.0001 - Pesquisar Medicamento - Atendente**
+**US#008.0001 - Pesquisar Medicamento - Atendente**
 
 **Papel responsável:** Atendente
 
@@ -39,7 +39,7 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
     Quantidade (20 caracteres);
     Informações adicionais (200 caracteres).
 
-### US#000.0002 - Pesquisar Medicamentos - Usuário
+### US#008.0002 - Pesquisar Medicamentos - Usuário
 
 **Papel responsável: Usuário**
 
@@ -71,12 +71,12 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 
 ---
-## US#000 - User Story Pesquisar Unidades/farmácias
+## US#009 - User Story Pesquisar Unidades/farmácias
 >Eu, como Usuário, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.
 
 ### Detalhamento técnico
 
-**US#000.0001 - Pesquisar Unidades/farmácias
+**US#009.0001 - Pesquisar Unidades/farmácias
 **Papel responsável: Usuário**
 
 **Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:

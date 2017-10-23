@@ -1,0 +1,108 @@
+Versão: 1.00
+
+# Backlog - Sprint 03
+
+## US#00 - User Story Pesquisar Medicamentos
+
+>Eu, como Usuário, desejo pesquisar por medicamentos no sistema, para saber quais farmácias (ou unidades de saúde) disponibilizam os medicamentos que faço uso.
+
+### Detalhamento técnico
+
+**US#000.0001 - Pesquisar Medicamento - Atendente**
+
+**Papel responsável:** Atendente
+
+**Descrição:** O Atendente pesquisar por medicamentos na unidade na qual trabalha e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
+
+     Nome do medicamento (100 caracteres);
+     Composição/fórmula (200 caracteres);
+     Código do medicamento (20 caracteres).
+
+**Critérios de Aceitação:**
+
+    Para realizar a busca é necessário que o atendente insira pelo menos uma das informações.
+    Após realizar a busca o sistema exibe uma lista com as seguintes informações sobre para cada medicamento encontrado:
+
+    Nome do medicamento (100 caracteres);
+    Código do medicamento (20 caracteres);
+    Quantidade (20 caracteres).
+
+
+Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
+    Nome do medicamento (100 caracteres);
+    Código do medicamento (20 caracteres);
+    Quantidade (20 caracteres);
+    Composição (300 caracteres);
+    Dosagens (200 caracteres);
+    Informações ao paciente (200 caracteres);
+    Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+    Quantidade (20 caracteres);
+    Informações adicionais (200 caracteres).
+
+### US#000.0002 - Pesquisar Medicamentos - Usuário
+
+**Papel responsável: Usuário**
+
+**Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
+
+        Nome do medicamento (100 caracteres);
+        Composição/fórmula (200 caracteres).
+
+**Critérios de Aceitação:**
+
+    Para realizar a busca é necessário que o usuário insira pelo menos uma das informações.
+    Após realizar a busca o sistema exibe uma lista com as seguintes informações sobre para cada medicamento encontrado:
+
+    Nome do medicamento (100 caracteres);
+    Nome da Unidade que disponibiliza este medicamento (50 caracteres);
+    Quantidade (20 caracteres).
+
+
+Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
+    Nome do medicamento (100 caracteres);
+    Código do medicamento (20 caracteres);
+    Quantidade (20 caracteres);
+    Composição (300 caracteres);
+    Dosagens (200 caracteres);
+    Informações ao paciente (200 caracteres);
+    Nome da Unidade que disponibiliza este medicamento (50 caracteres);
+    Quantidade (20 caracteres);
+    Informações adicionais (200 caracteres).
+
+
+---
+## US#000 - User Story Pesquisar Unidades/farmácias
+>Eu, como Usuário, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.
+
+### Detalhamento técnico
+
+**US#000.0001 - Pesquisar Unidades/farmácias
+**Papel responsável: Usuário**
+
+**Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
+
+    Nome da Unidade (100 caracteres);
+    Nome do Setor/bairro (100 caracteres).
+
+**Critérios de Aceitação:**
+
+    Para realizar a busca é necessário que o usuário insira pelo menos uma das informações.
+    Após realizar a busca o sistema exibe uma lista com as seguintes informações para cada unidade encontrada:
+      Nome da Unidade (100 caracteres);
+      Telefone da Unidade (15 caracteres);
+
+
+Ao selecionar um dos itens da lista é exibida as seguintes informações sobre a unidade:
+
+
+>* Nome da Unidade (100 caracteres);
+>* Identificador da Unidade (20 caracteres);
+>* Endereço da Unidade 
+>>* Logradouro (50 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (15 caracteres);
+>>* Cidade (20 caracteres);
+>>* Estado (20 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone da Unidade (15 caracteres);
+>* Horário de funcionamento da Unidade (10 caracteres).

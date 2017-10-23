@@ -161,7 +161,7 @@ Descrição: O usuário realizará a reserva de seus medicamentos no sistema, pa
 
 **Papel responsável:** Atendente
 
-Descrição: Ao entregar o medicamento reservado para o usuário, o Atendente informa os dados abaixo para o sistema:
+Descrição: Ao entregar o medicamento para o usuário, o Atendente informa os dados abaixo para o sistema:
 
         Nome do Usuário (100 caracteres);
         Nome do medicamento (100 caracteres);
@@ -172,7 +172,6 @@ Descrição: Ao entregar o medicamento reservado para o usuário, o Atendente in
 
 **Critérios de Aceitação:**
 
-    Ao confirmar a Entrega, o sistema retira esse "pedido/solicitação" da Lista de Reservas.
     Ao confirmar a Entrega, o sistema dá baixa desse medicamento no estoque.
     Apenas um Atendente cadastrado e autorizado poderá confirmar a Entrega de um medicamento no sistema.
     O único campos de preenchimento opcional é o "Informações adicionais", os demais são de preenchimento obrigatório.

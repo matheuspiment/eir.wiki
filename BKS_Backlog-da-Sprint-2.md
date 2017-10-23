@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Backlog - Sprint 02
 
@@ -153,7 +153,7 @@ Descrição: O usuário realizará a reserva de seus medicamentos no sistema, pa
 
 ## US#013 - User Story Entregar medicamentos 
 
->Eu, como Atendente desejo realizar Entregar dos medicamentos reservado para os usuários do sistema.  
+>Eu, como Atendente desejo realizar e registrar a Entregar dos medicamentos para os usuários do sistema.  
 
 ### Detalhamento técnico
 

@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Introdução
 
@@ -30,7 +30,7 @@ O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e 
 ![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/UsuarioXsistema.png)
 
 * **Usuário**
-   - O usuário utiliza o sistema para visualizar informações e realizar solicitações, exemplo: o usuário utiliza o sistema para consultar relatórios, solicitação de medicamentos.
+   - O usuário utiliza o sistema para visualizar informações, exemplo: o usuário utiliza o sistema para consultar relatórios, e medicamentos.
    - O usuário depende do atendente para realizar a retirada do sistema em uma Unidade de Saúde. 
 
 * **Atendente** 
@@ -40,6 +40,3 @@ O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e 
    - O administrador utilizar o sistema para realizar consultas de relatórios, mantem categorias de medicamentos, mantem unidade, entre outras.
    - O administrador mantem atendente. 
 
-# Casos Críticos
-
-![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/CasosCriticos.png)

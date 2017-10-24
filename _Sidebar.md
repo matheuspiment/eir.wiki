@@ -11,6 +11,8 @@
 
 * [DVS - Documento de Visão](https://github.com/matheuspiment/eir/wiki/DVS_Documento-de-Visão)
    - [Interação do Sistema](https://github.com/matheuspiment/eir/wiki/Interacao-sistema)
+   - [Diagrama de Classes](https://github.com/matheuspiment/eir/wiki/Diagrama-Classes)
+   - [Diagrama de Dados](https://github.com/matheuspiment/eir/wiki/Diagrama-dados)
 
 ---
 ## Sprint 0

@@ -29,15 +29,15 @@ Versão: 1.00
 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
-    Nome do medicamento (100 caracteres);
-    Código do medicamento (20 caracteres);
-    Quantidade (20 caracteres);
-    Composição (300 caracteres);
-    Dosagens (200 caracteres);
-    Informações ao paciente (200 caracteres);
-    Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
-    Quantidade (20 caracteres);
-    Informações adicionais (200 caracteres).
+>* Nome do medicamento (100 caracteres);
+>* Código do medicamento (20 caracteres);
+>* Quantidade (20 caracteres);
+>* Composição (300 caracteres);
+>* Dosagens (200 caracteres);
+>* Informações ao paciente (200 caracteres);
+>* Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
+>* Quantidade (20 caracteres);
+>* Informações adicionais (200 caracteres).
 
 **US#008.0002 - Pesquisar Medicamentos - Usuário**
 
@@ -59,15 +59,15 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
-    Nome do medicamento (100 caracteres);
-    Código do medicamento (20 caracteres);
-    Quantidade (20 caracteres);
-    Composição (300 caracteres);
-    Dosagens (200 caracteres);
-    Informações ao paciente (200 caracteres);
-    Nome da Unidade que disponibiliza este medicamento (50 caracteres);
-    Quantidade (20 caracteres);
-    Informações adicionais (200 caracteres).
+>* Nome do medicamento (100 caracteres);
+>* Código do medicamento (20 caracteres);
+>* Quantidade (20 caracteres);
+>* Composição (300 caracteres);
+>* Dosagens (200 caracteres);
+>* Informações ao paciente (200 caracteres);
+>* Nome da Unidade que disponibiliza este medicamento (50 caracteres);
+>* Quantidade (20 caracteres);
+>* Informações adicionais (200 caracteres).
 
 ---
 ## US#009 - User Story Pesquisar Unidades/farmácias

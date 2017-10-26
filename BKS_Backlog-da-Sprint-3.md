@@ -39,7 +39,7 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
     Quantidade (20 caracteres);
     Informações adicionais (200 caracteres).
 
-### US#008.0002 - Pesquisar Medicamentos - Usuário
+**US#008.0002 - Pesquisar Medicamentos - Usuário**
 
 **Papel responsável: Usuário**
 
@@ -69,14 +69,13 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
     Quantidade (20 caracteres);
     Informações adicionais (200 caracteres).
 
-
 ---
 ## US#009 - User Story Pesquisar Unidades/farmácias
 >Eu, como Usuário, desejo pesquisar por farmácias no sistema, para saber horário de atendimento, funcionamento, endereço e telefone das unidades.
 
 ### Detalhamento técnico
 
-**US#009.0001 - Pesquisar Unidades/farmácias
+**US#009.0001 - Pesquisar Unidades/farmácias**
 **Papel responsável: Usuário**
 
 **Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
@@ -94,7 +93,6 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre a unidade:
 
-
 >* Nome da Unidade (100 caracteres);
 >* Identificador da Unidade (20 caracteres);
 >* Endereço da Unidade 
@@ -106,3 +104,35 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 >>* Complemento (150 caracteres);
 >* Telefone da Unidade (15 caracteres);
 >* Horário de funcionamento da Unidade (10 caracteres).
+
+---
+
+## US#017 - User Story Relatório gerencial/administrativo
+>Eu, como Administrador desejo que o sistema apresente relatórios Administrativos.
+
+### Detalhamento técnico
+
+**US#017.0001 - Emitir Relatório**  
+  
+**Papel responsável: Funcionário**  
+  
+**Descrição:** O Funcionário deseja obter relatórios gerenciais e administrativos, para isso deve inserir as seguintes informações:
+
+    Data inicial (10 caracteres);
+    Data final (10 caracteres).
+
+**Critérios de Aceitação:**
+
+    Para realizar a busca é necessário que o usuário insira datas válidas.
+    A data inicial deve ser cronologicamente menor que a data final.
+    A data final não poderá ser cronologicamente maior que a data atual.
+    O relatório emitido deverá possuir os seguintes campos:
+
+>* Nome da Unidade (100 caracteres);
+>* Identificador da Unidade (20 caracteres);
+>* Data de emissão do relatório (10 caracteres); 
+>* Período referente ao relatório (data inicial e data final) (15 caracteres);
+>* Medicamentos fornecidos (10 caracteres);
+>>* Nome do medicamento (100 caracteres);
+>>* Código do medicamento (10 caracteres); 
+>>* Quantidade (10 caracteres).

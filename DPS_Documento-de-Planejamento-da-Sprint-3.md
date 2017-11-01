@@ -2,7 +2,7 @@ Versão: 1.00
 
 # Planejamento
 
-**Número da Sprint:**   
+**Número da Sprint:** 3  
 **Data de Início:** 30/10/2017  
 **Data de Término:** 13/11/2017  
 **Duração:** Duas semanas  

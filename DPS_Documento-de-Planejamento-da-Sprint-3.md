@@ -6,7 +6,7 @@ Versão: 1.00
 **Data de Início:** 30/10/2017  
 **Data de Término:** 13/11/2017  
 **Duração:** Duas semanas  
-**Pontos Planejados:**  100
+**Pontos Planejados:**  100  
 **Pontos Adicionados (Dívida):**  
 
 # Papéis

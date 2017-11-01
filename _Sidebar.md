@@ -40,3 +40,10 @@
 * [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-3)
 
 * [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-3)
+
+## Sprint 4
+* [DPS - Documento de Planejamento da Sprint](https://github.com/matheuspiment/eir/wiki/DPS_Documento-de-Planejamento-da-Sprint-4)
+
+* [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-4)
+
+* [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-4)

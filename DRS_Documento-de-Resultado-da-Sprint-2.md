@@ -1,6 +1,25 @@
-Versão: 1.00
+Versão: 1.01
 
 # Resultados da sprint 2
+
+## Análise do scrum master
+
+A sprint ocorreu de acordo com o que havia sido planejado. Nesta sprint houveram o refinamento das histórias de usuário para a próxima sprint e o desenvolvimento das funcionalidades de manter medicamento, manter usuário e entregar medicamentos, devido a verificação de uma complexidade, houve a necessidade de adiamento da funcionalidade de reservar medicamentos (mais informações na seção de Informações Adicionais abaixo). Vale lembrar, que este desvio já estava planejado desde semana passada, então apesar disso, todas as histórias planejadas para esta sprint foram concluídas.
+
+## Gráfico do Burndown
+
+![Burndown Sprint 2](https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-2.png)
+
+## Retrospectiva (sprint review)
+
+### Pontos positivos
+* Disseminação do conhecimento
+* Treinamento dos membros da equipe.
+* Houve um bom comprometimento com as atividades.
+
+###  Pontos negativos
+* O número de reuniões foram poucas.
+* A carga de estudos de outras matérias na universidade ocasionou um maior cansaço por parte da equipe.
 
 ## Informações adicionais:
 

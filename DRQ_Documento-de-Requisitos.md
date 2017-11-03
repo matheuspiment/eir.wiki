@@ -36,9 +36,9 @@ _<Nome, cpf, matricula, Endereço, Telefone, E-mail, função, data de admissão
 
 ### US#003
 
-**Pesquisar paciente** 
+**Pesquisar Usuário** 
 
-Eu, como Administrador, desejo pesquisar por pacientes cadastrados no sistema, para confirmar dados e a entrega de medicamentos solicitados/reservados.  
+Eu, como Administrador, desejo pesquisar por usuários cadastrados no sistema, para confirmar dados e a entrega de medicamentos solicitados/reservados.  
 
 **Critérios de Aceitação**
 * Só o administrador e atendente pode acessar as informações.   

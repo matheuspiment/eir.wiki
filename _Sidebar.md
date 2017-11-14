@@ -15,6 +15,10 @@
    - [Diagrama de Dados](https://github.com/matheuspiment/eir/wiki/Diagrama-dados)
 
 ---
+# **Encerramento do Projeto**
+* [Apresentação do Sistema]()
+* [Apresentação do Desenvolvimento]()
+---
 ## Sprint 0
 * [DPS - Documento de Planejamento da Sprint](https://github.com/matheuspiment/eir/wiki/DPS_Documento-de-Planejamento-da-Sprint--0)
 
@@ -48,7 +52,3 @@
 
 * [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-4)
 
----
-# **Encerramento do Projeto**
-* [Apresentação do Sistema]()
-* [Apresentação do Desenvolvimento]()

@@ -47,3 +47,8 @@
 * [BKS - Backlog da Sprint](https://github.com/matheuspiment/eir/wiki/BKS_Backlog-da-Sprint-4)
 
 * [DRS - Documento de Resultado da Sprint](https://github.com/matheuspiment/eir/wiki/DRS_Documento-de-Resultado-da-Sprint-4)
+
+---
+# **Encerramento do Projeto**
+* [Apresentação do Sistema]()
+* [Apresentação do Desenvolvimento]()

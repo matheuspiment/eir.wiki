@@ -6,7 +6,7 @@ Versão: 1.00
 Na sprint houve um certo atraso para a conclusão das US planejadas porém ao final da sprint o time de desenvolvimento acançou um burndown aceitável. Foi possível observar também que a equipe estava empenhada em seguir o planejamento da sprint para entregar o máximo possível ao final, isso se comprova pela maior cobrança entre os membros durante os stand ups e pelo grupo no wpp.  
 
 ## Gráfico do BurnDown
-> https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-3.png
+> ![Imagem](https://github.com/matheuspiment/eir/blob/master/docs/burndown-sprint-3.png)
 
 ## Retrospectiva (sprint review)
 

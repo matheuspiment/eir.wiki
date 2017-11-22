@@ -20,7 +20,8 @@ Versão: 1.00
 **Critérios de Aceitação:**
 <pre>
 Para realizar a busca é necessário que o atendente insira pelo menos uma das informações.
-Após realizar a busca o sistema exibe uma lista com as seguintes informações para cada usuário encontrado:
+Após realizar a busca o sistema exibe uma lista com as seguintes informações para cada 
+usuário encontrado:
 
      Nome do usuário (100 caracteres);
      CPF do usuário (15 caracteres);

@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Backlog - Sprint 04
 
@@ -61,5 +61,27 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 **Critérios de Aceitação:**
 <pre>
 O sistema exibirá a seguinte lista com as dúvidas mais frequentes:
+
+O que é o Eir?
+O Eir é um projeto de um website para os cidadão da cidade de Goiânia - Goiás. O 
+projeto tem como finalidade facilitar o acesso à informação de disponibilidade de 
+medicamentos em Unidades Básicas de Saúde, Hospitais e Farmácias de Alto Custo da 
+Prefeitura Municipal de Goiânia -­ GO.
+
+Quais as Informações que o Eir me fornece?
+O Eir disponibiliza informações referentes às unidades, como endereço, telefone, 
+horário de funcionamento e quais os medicamentos que esta unidade oferece aos usuários.
+As unidades, o Eir disponibilizar recurso para controle e atualização de seu estoque.
+
+Como faço para visualizar os medicamentos disponíveis em uma unidade?
+Basta fazer seu cadastro no Eir e depois localizar a unidade desejada na página 
+de “Busca / Pesquisa”.
+
+Sendo gestor de uma unidade que fornece medicamentos, como faço para usufruir dos 
+recursos do Eir?
+Basta que faça o cadastro da unidade de saúde no sistema, após isso, será possível: 
+cadastrar Funcionários, cadastrar usuários, cadastrar medicamentos, pesquisar dados 
+cadastrais de usuários, pesquisar por medicamentos, ter total controle do estoque de 
+sua unidade e receber relatórios administrativos.
 
 </pre>

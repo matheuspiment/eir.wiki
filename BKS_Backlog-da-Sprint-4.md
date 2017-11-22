@@ -20,8 +20,7 @@ Versão: 1.00
 **Critérios de Aceitação:**
 <pre>
 Para realizar a busca é necessário que o atendente insira pelo menos uma das informações.
-Após realizar a busca o sistema exibe uma lista com as seguintes informações sobre para 
-cada usuário encontrados encontrado:
+Após realizar a busca o sistema exibe uma lista com as seguintes informações para cada usuário encontrado:
 
      Nome do usuário (100 caracteres);
      CPF do usuário (15 caracteres);
@@ -44,4 +43,22 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
      Nome da mãe (40 caracteres);
      Data de nascimento (10 caracteres);
      Informações adicionais (200 caracteres).
+</pre>
+  
+## US#012 - User Story Perguntas e Respostas
+
+>Eu, como Usuário, desejo que o sistema ofereça uma área onde eu possa tirar minhas duvidas sobre como proceder para obter minha medicação.
+
+### Detalhamento técnico
+
+**US#012.0001 - Lista com Perguntas e Respostas**
+
+**Papel responsável:** Usuários
+
+**Descrição:** O Usuários acessa a área "Perguntas e Respostas" nesta área há uma Lista com as principais duvidas dos usuários à respeito da utilização dos Eir e como ele pode auxilia-ló na busca por seus medicamentos.
+
+**Critérios de Aceitação:**
+<pre>
+O sistema exibirá a seguinte lista com as dúvidas mais frequentes:
+
 </pre>

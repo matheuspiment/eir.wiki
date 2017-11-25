@@ -1,4 +1,4 @@
-Versão: 1.01
+Versão: 1.02
 
 # Backlog - Sprint 02
 

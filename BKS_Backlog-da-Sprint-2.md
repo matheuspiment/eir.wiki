@@ -14,13 +14,13 @@ Versão: 1.01
 
 **Descrição:** O Atendente realizar o cadastro de medicamentos no sistema, com os dados abaixo:
 
-        Nome do medicamento (100 caracteres);
-        Composição (300 caracteres);
-        Dosagens (200 caracteres);
-        Informações ao paciente (200 caracteres);
-        Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
-        Quantidade (20 caracteres);
-        Informações adicionais (200 caracteres).
+>* Nome do medicamento (200 caracteres);
+>* Código de barras (número inteiro);
+>* Composição (200 caracteres);
+>* Tipo (30 caracteres);
+>* Dosagens (100 caracteres);
+>* Informações (200 caracteres);
+>* Data de atualização (formato de data e hora).  
 
 **Critérios de Aceitação:**
 
@@ -35,10 +35,10 @@ Versão: 1.01
 
 **Descrição:** O Atendente pode realizar a edição dos dados listados abaixo dos medicamento existentes no sistema.
 
-        Informações ao paciente (200 caracteres);
-        Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
-        Quantidade (20 caracteres);
-        Informações adicionais (200 caracteres).
+>* Composição (200 caracteres);
+>* Tipo (30 caracteres);
+>* Dosagens (100 caracteres);
+>* Informações (200 caracteres);
 
 **Critérios de Aceitação:**
 
@@ -70,23 +70,19 @@ Versão: 1.01
 
 Descrição: O usuário realizar o seu próprio cadastro no sistema, com os dados abaixo:
 
-        Nome (100 caracteres);
-        cpf (15 caracteres);
-        Senha (8 caracteres);
-        Endereço:
-
-            Logradouro (50 caracteres);
-            Bairro (100 caracteres);
-            CEP (15 caracteres);
-            Cidade (20 caracteres);
-            Estado (20 caracteres);
-            Complemento (150 caracteres);
-
-        Telefone (12 caracteres);
-        E-mail (50 caracteres);
-        Nome da mãe (40 caracteres);
-        data de nascimento (10 caracteres);
-        Informações adicionais (200 caracteres).
+>* Nome (200 caracteres);
+>* Cpf (número inteiro);
+>* Matricula (número inteiro);
+>* Endereço:
+>>* Logradouro (100 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (8 caracteres);
+>>* Cidade (100 caracteres);
+>>* UF (2 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone (11 caracteres);
+>* E-mail (50 caracteres);
+>* Data de cadastro (formato de data e hora);
 
 **Critérios de Aceitação:**
 
@@ -100,21 +96,19 @@ Descrição: O usuário realizar o seu próprio cadastro no sistema, com os dado
 
 Descrição: O usuário pode realizar a edição dos dados listados abaixo.
 
-        Nome (100 caracteres);
-        Senha (8 caracteres);
-        Endereço:
-
-            Logradouro (50 caracteres);
-            Bairro (100 caracteres);
-            CEP (15 caracteres);
-            Cidade (20 caracteres);
-            Estado (20 caracteres);
-            Complemento (150 caracteres);
-
-        Telefone (12 caracteres);
-        E-mail (50 caracteres);
-        Nome da mãe (40 caracteres);
-        Informações adicionais (200 caracteres).
+>* Nome (200 caracteres);
+>* Cpf (número inteiro);
+>* Matricula (número inteiro);
+>* Endereço:
+>>* Logradouro (100 caracteres);
+>>* Bairro (100 caracteres);
+>>* CEP (8 caracteres);
+>>* Cidade (100 caracteres);
+>>* UF (2 caracteres); 
+>>* Complemento (150 caracteres);
+>* Telefone (11 caracteres);
+>* E-mail (50 caracteres);
+>* Data de cadastro (formato de data e hora);
 
 **Critérios de Aceitação:**
 

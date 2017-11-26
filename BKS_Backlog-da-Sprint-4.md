@@ -24,20 +24,20 @@ Após realizar a busca o sistema exibe uma lista com as seguintes informações 
 usuário encontrado:
 
      Nome do usuário (100 caracteres);
-     CPF do usuário (15 caracteres);
-     Telefone: (12 caracteres).
+     CPF do usuário (11 caracteres);
+     Telefone: (11 caracteres).
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o usuário:
 
      Nome (100 caracteres);
-     cpf (15 caracteres);
+     cpf (11 caracteres);
      Senha (8 caracteres);
      Endereço:
-          Logradouro (50 caracteres);
+          Logradouro (100 caracteres);
           Bairro (100 caracteres);
-          CEP (15 caracteres);
-          Cidade (20 caracteres);
-          Estado (20 caracteres);
+          CEP (8 caracteres);
+          Cidade 100 caracteres);
+          Estado (2 caracteres);
           Complemento (150 caracteres);
      Telefone (12 caracteres);
      E-mail (50 caracteres);

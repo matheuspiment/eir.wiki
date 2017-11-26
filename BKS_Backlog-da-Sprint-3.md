@@ -14,26 +14,26 @@ Versão: 1.00
 
 **Descrição:** O Atendente pesquisar por medicamentos na unidade na qual trabalha e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
 
-     Nome do medicamento (100 caracteres);
+     Nome do medicamento (200 caracteres);
      Composição/fórmula (200 caracteres);
-     Código do medicamento (20 caracteres).
+     Código do medicamento (inteiro grande - 20 caracteres).
 
 **Critérios de Aceitação:**
 
     Para realizar a busca é necessário que o atendente insira pelo menos uma das informações.
     Após realizar a busca o sistema exibe uma lista com as seguintes informações sobre para cada medicamento encontrado:
 
-    Nome do medicamento (100 caracteres);
-    Código do medicamento (20 caracteres);
+    Nome do medicamento (200 caracteres);
+    Código do medicamento (inteiro grande - 20 caracteres);
     Quantidade (20 caracteres).
 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
->* Nome do medicamento (100 caracteres);
->* Código do medicamento (20 caracteres);
+>* Nome do medicamento (200 caracteres);
+>* Código do medicamento (inteiro grande - 20 caracteres);
 >* Quantidade (20 caracteres);
->* Composição (300 caracteres);
->* Dosagens (200 caracteres);
+>* Composição (200 caracteres);
+>* Dosagens (100 caracteres);
 >* Informações ao paciente (200 caracteres);
 >* Informações técnicas - Dados farmacológicos gerais sobre o medicamento (500 caracteres);
 >* Quantidade (20 caracteres);
@@ -45,7 +45,7 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 **Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
 
-        Nome do medicamento (100 caracteres);
+        Nome do medicamento (200 caracteres);
         Composição/fórmula (200 caracteres).
 
 **Critérios de Aceitação:**
@@ -59,13 +59,13 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre o medicamento:
->* Nome do medicamento (100 caracteres);
->* Código do medicamento (20 caracteres);
+>* Nome do medicamento (200 caracteres);
+>* Código do medicamento (inteiro grande - 20 caracteres);
 >* Quantidade (20 caracteres);
 >* Composição (300 caracteres);
 >* Dosagens (200 caracteres);
 >* Informações ao paciente (200 caracteres);
->* Nome da Unidade que disponibiliza este medicamento (50 caracteres);
+>* Nome da Unidade que disponibiliza este medicamento (200 caracteres);
 >* Quantidade (20 caracteres);
 >* Informações adicionais (200 caracteres).
 
@@ -80,30 +80,30 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 
 **Descrição:** O Usuário pesquisa por medicamentos e visualiza no sistema os medicamentos do estoque da unidade, para isso deve inserir pelo menos uma das seguintes informações:
 
-    Nome da Unidade (100 caracteres);
+    Nome da Unidade (200 caracteres);
     Nome do Setor/bairro (100 caracteres).
 
 **Critérios de Aceitação:**
 
     Para realizar a busca é necessário que o usuário insira pelo menos uma das informações.
     Após realizar a busca o sistema exibe uma lista com as seguintes informações para cada unidade encontrada:
-      Nome da Unidade (100 caracteres);
-      Telefone da Unidade (15 caracteres);
+      Nome da Unidade (200 caracteres);
+      Telefone da Unidade (11 caracteres);
 
 
 Ao selecionar um dos itens da lista é exibida as seguintes informações sobre a unidade:
 
->* Nome da Unidade (100 caracteres);
->* Identificador da Unidade (20 caracteres);
+>* Nome da Unidade (200 caracteres);
+>* Identificador da Unidade (inteiro grande - 20 caracteres);
 >* Endereço da Unidade 
->>* Logradouro (50 caracteres);
+>>* Logradouro (100 caracteres);
 >>* Bairro (100 caracteres);
->>* CEP (15 caracteres);
+>>* CEP (8 caracteres);
 >>* Cidade (20 caracteres);
 >>* Estado (20 caracteres); 
->>* Complemento (150 caracteres);
->* Telefone da Unidade (15 caracteres);
->* Horário de funcionamento da Unidade (10 caracteres).
+>>* Complemento (100 caracteres);
+>* Telefone da Unidade (11 caracteres);
+>* Horário de funcionamento da Unidade (tipo time/horário).
 
 ---
 
@@ -128,11 +128,11 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
     A data final não poderá ser cronologicamente maior que a data atual.
     O relatório emitido deverá possuir os seguintes campos:
 
->* Nome da Unidade (100 caracteres);
->* Identificador da Unidade (20 caracteres);
+>* Nome da Unidade (200 caracteres);
+>* Identificador da Unidade (inteiro grande - 20 caracteres);
 >* Data de emissão do relatório (10 caracteres); 
->* Período referente ao relatório (data inicial e data final) (15 caracteres);
+>* Período referente ao relatório (data inicial e data final) (tipo date/data);
 >* Medicamentos fornecidos (10 caracteres);
->>* Nome do medicamento (100 caracteres);
->>* Código do medicamento (10 caracteres); 
+>>* Nome do medicamento (200 caracteres);
+>>* Código do medicamento (inteiro grande - 10 caracteres); 
 >>* Quantidade (10 caracteres).

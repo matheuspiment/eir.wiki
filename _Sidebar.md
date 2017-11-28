@@ -18,7 +18,7 @@
 ---
 # **Encerramento do Projeto**
 
-* [GQA - Garantia da Qualidade]()
+* [GQA - Garantia da Qualidade](https://github.com/matheuspiment/eir/wiki/GQA_Garantia-da-Qualidade)
 * [ADE - Apresentação do Desenvolvimento]()
 ---
 # **Execução do Projeto**

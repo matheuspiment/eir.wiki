@@ -1,4 +1,4 @@
-Versão: 3.00
+Versão: 3.01
 
 # Propósito
 
@@ -70,11 +70,14 @@ Neste projeto serão utilizadas as duas metodologias ágeis de forma conjunta, o
 **Papel:**_Analista de Projeto_    
 **Responsabilidades:** _Cria  a estrutura do software a ser desenvolvido. Define o framework a ser usado na aplicação. Define a proposta de solução. Define a arquitetura. Identifica os casos críticos no sistema. Documenta a estratégia para situações críticas. Define visão geral do sistema._    
 
-**Papel:** _Time/Equipe do Projeto_  
+**Papel:** _Time/Equipe do Projeto/Desenvolvedor_  
 **Responsabilidades:** _Desenvolve novas soluções para o projeto. Auxilia na definição do backlog do projeto. Executa as atividades definitas no Sprint. Corrige erros/defeitos no sistema. Gerencia as atividades realizadas no Sprint. Participa das reuniões referentes ao Sprint. Propõe melhorias no processo de desenvolvimento._  
 
 **Papel:** _Patrocinador_  
 **Responsabilidades:** _Fornece requisitos. Valida o sprint/produto. Define o Sprint através da priorização de requisito/historias de usuário._  
+
+**Papel:** _Testador_  
+**Responsabilidades:** _Assegurar as atividades centrais do esforço de teste, que envolve conduzir os testes necessários e registrar os resultados desses testes._   
 
 # Métricas
 

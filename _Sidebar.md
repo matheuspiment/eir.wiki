@@ -18,8 +18,8 @@
 ---
 # **Encerramento do Projeto**
 
-* [Apresentação do Sistema]()
-* [Apresentação do Desenvolvimento]()
+* [GQA - Garantia da Qualidade]()
+* [ADE - Apresentação do Desenvolvimento]()
 ---
 # **Execução do Projeto**
 

@@ -1,4 +1,4 @@
-Versão: 1.08
+Versão: 1.09
 
 ## 1. Introdução
 
@@ -61,11 +61,13 @@ O número de versão dos artefatos muda de acordo com as regras descritas a segu
 #### 2.3	Método de identificação
 | Acrônimos | Significado |
 |:---------------:|:-----------:|
+| PRP | Processo do Projeto |
 | PCP | Plano de Configuração do Projeto |
 | TAP | Termo de Abertura do Projeto |
 | DRQ | Documento de Requisitos |
 | DVS | Documento de Visão |
-| ECT | Especificação dos Casos de Testes |
 | DPS | Documento de Planejamento da Sprint |
 | BKS | Backlog da Sprint |
 | DRS | Documento de Resultado da Sprint |
+| GQA | Garantia da Qualidade |
+| ADE | Apresentação do Desenvolvimento |

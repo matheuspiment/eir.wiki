@@ -59,29 +59,37 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 **Descrição:** O Usuários acessa a área "Perguntas e Respostas" nesta área há uma Lista com as principais duvidas dos usuários à respeito da utilização dos Eir e como ele pode auxilia-ló na busca por seus medicamentos.
 
 **Critérios de Aceitação:**
-<pre>
-O sistema exibirá a seguinte lista com as dúvidas mais frequentes:
+>O sistema exibirá a seguinte lista com as dúvidas mais frequentes:
 
-O que é o Eir?
-O Eir é um projeto de um website para os cidadão da cidade de Goiânia - Goiás. O 
-projeto tem como finalidade facilitar o acesso à informação de disponibilidade de 
-medicamentos em Unidades Básicas de Saúde, Hospitais e Farmácias de Alto Custo da 
-Prefeitura Municipal de Goiânia -­ GO.
+>**O que é o Eir?**   
+>O Eir é um projeto de um website para os cidadão da cidade de Goiânia - Goiás. O projeto tem como finalidade facilitar o acesso à informação de disponibilidade de medicamentos em Unidades Básicas de Saúde, Hospitais e Farmácias de Alto Custo da Prefeitura Municipal de Goiânia -­ GO.
+---
+>**Quais as Informações que o Eir me fornece?**   
+>O Eir disponibiliza informações referentes às unidades, como endereço, telefone, horário de funcionamento e quais os medicamentos que esta unidade oferece.
+---
+>**Com o Eir é possível realizar a compra de medicamentos?**   
+>O Eir é uma solução de alunos de graduação em Engenharia de Software da UFG/INF, com o intuito de facilitar o acesso a informação dos cidadão de Goiânia, o seu objetivo é garantir ao cidadão o acesso aos medicamentos disponibilizados pela rede publica. Desda maneira o Eir não caracteriza ou divulga informações sobre venda de medicamentos.
+---
+>**Como faço para usufruir das funcionalidades do Eir?**   
+>Para ter acesso a todas as funcionalidades disponibilizadas pelo Eir basta fazer o seu cadastrado.
+---
 
-Quais as Informações que o Eir me fornece?
-O Eir disponibiliza informações referentes às unidades, como endereço, telefone, 
-horário de funcionamento e quais os medicamentos que esta unidade oferece aos usuários.
-As unidades, o Eir disponibilizar recurso para controle e atualização de seu estoque.
 
-Como faço para visualizar os medicamentos disponíveis em uma unidade?
-Basta fazer seu cadastro no Eir e depois localizar a unidade desejada na página 
-de “Busca / Pesquisa”.
+## US#016 - User Story Relatório para usuário
 
-Sendo gestor de uma unidade que fornece medicamentos, como faço para usufruir dos 
-recursos do Eir?
-Basta que faça o cadastro da unidade de saúde no sistema, após isso, será possível: 
-cadastrar Funcionários, cadastrar usuários, cadastrar medicamentos, pesquisar dados 
-cadastrais de usuários, pesquisar por medicamentos, ter total controle do estoque de 
-sua unidade e receber relatórios administrativos.
+>Eu, como Usuário desejo que o sistema apresente um relatórios contendo as informações publicas referente a distribuição dos medicamentos.
 
-</pre>
+### Detalhamento técnico
+
+**US#016.0001 - Relatório para usuário**
+
+**Papel responsável:** usuário
+
+**Descrição:** O usuário visualizar um relatório com as informações abaixo:
+* Nome da unidade;
+* Quantidade de medicamentos recebidos;
+* Quantidade de medicamentos distribuído.
+
+**Critérios de Aceitação:**
+>Não deve apresentar informações confidencias nem pessoais.
+>Deve ser uma ferramenta de fiscalização.

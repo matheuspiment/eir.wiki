@@ -1,4 +1,4 @@
-Versão: 1.01
+Versão: 1.09
 
 # Backlog - Sprint 04
 
@@ -79,7 +79,14 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 >**O Eir divulga minhas informações?**   
 >Não, o Eir não funciona como uma rede social, o seu papel é exclusivamente facilitar o acesso as informações de forma rápida e segura, para o Eir toda e qualquer informação de seus usuários é pessoal e de domínio não publico e apenas pessoas com perfil restrito a profissionais da área da saúde tem acesso ao mesmo.
 --- 
-
+>**O Eir funciona em quais sistemas operacionais?**   
+>O Eir é um WebSite e funciona através do browser então em qualquer sistemas operacional (Linux, Windows, Mac, entre outros) com um browser instalado e com acesso a internet já é possível usufruir de todas as funcionalidades do Eir.
+---
+>**Posso acessar o Eir pelo celular?**    
+>Sim, basta ter um navegador instalado e acesso a internet em seu aparelho.
+---
+>**Para acessar o Eir eu preciso de acesso a internet?**   
+>Sim, o Eir é um WebSite online que necessita de acesso a internet para dar informações em tempo real sobre a disponibilidade de medicamentos bem como informações referente as unidades cadastradas.
 
 ## US#016 - User Story Relatório para usuário
 

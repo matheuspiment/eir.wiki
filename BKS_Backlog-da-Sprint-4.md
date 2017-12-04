@@ -73,6 +73,12 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 >**Como faço para usufruir das funcionalidades do Eir?**   
 >Para ter acesso a todas as funcionalidades disponibilizadas pelo Eir basta fazer o seu cadastrado.
 ---
+>**É necessário o pagamento de taxas para ter acesso ao Eir?**   
+>Não, o Eir é totalmente gratuito.
+--- 
+>**O Eir divulga minhas informações?**   
+>Não, o Eir não funciona como uma rede social, o seu papel é exclusivamente facilitar o acesso as informações de forma rápida e segura, para o Eir toda e qualquer informação de seus usuários é pessoal e de domínio não publico e apenas pessoas com perfil restrito a profissionais da área da saúde tem acesso ao mesmo.
+--- 
 
 
 ## US#016 - User Story Relatório para usuário

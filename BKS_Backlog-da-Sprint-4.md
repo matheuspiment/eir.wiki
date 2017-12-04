@@ -104,5 +104,5 @@ Ao selecionar um dos itens da lista é exibida as seguintes informações sobre 
 * Quantidade de medicamentos distribuído.
 
 **Critérios de Aceitação:**
->Não deve apresentar informações confidencias nem pessoais.
->Deve ser uma ferramenta de fiscalização.
+* Não deve apresentar informações confidencias nem pessoais.
+* Deve ser uma ferramenta de fiscalização.

@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.04
 
 # Resultados da sprint
 
@@ -22,4 +22,6 @@ Na sprint houve um certo atraso para a conclusão das US planejadas porém ao fi
 * Entregas demoradas, pull requests sendo submetidos muito tarde.
 * Outras matérias causando sobrepeso nos membros da equipe.
 
-## Resultado das Metrícas
+## Resultado das Métricas
+
+![Imagens](https://github.com/antoni-s/teste/blob/master/tela-metricas-eir.png)

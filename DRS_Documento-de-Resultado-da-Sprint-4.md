@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.01
 
 # Resultados da sprint
 
@@ -21,4 +21,6 @@ Notou-se uma sobrecarga ao membros do time pelo fato da sprint esteve alinhado c
 ### Pontos negativos
 * Nada a declarar.
 
-## Resultado das Metrícas
+## Resultado das Métricas
+
+![Imagens](https://github.com/antoni-s/teste/blob/master/tela-metricas-eir.png)

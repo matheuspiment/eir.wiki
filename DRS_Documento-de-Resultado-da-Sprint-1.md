@@ -1,4 +1,4 @@
-Versão: 1.00
+Versão: 1.07
 
 # Resultados da sprint 1
 
@@ -34,4 +34,6 @@ A sprint ocorreu de acordo com o esperado. Foi planejado para esta sprint o refi
 * Outras matérias causando sobrepeso nos membros da equipe.
 * Começo tardio no detalhamento de algumas hitórias.
 
-## Resultado das Metrícas 
+## Resultado das Métricas 
+
+![Imagens](https://github.com/antoni-s/teste/blob/master/tela-metricas-eir.png)
